@@ -302506,56 +302506,6 @@ path descends, to the south quite steeply.
         <contents>There is a lot of snow on the ground.
 </contents>
     </room>
-    <room id="15267" server_id="5660169" name="The Redhorn Pass">
-        <area>the Redhorn Pass</area>
-        <align>NEUTRAL</align>
-        <portable>PORTABLE</portable>
-        <ridable>NOT_RIDABLE</ridable>
-        <sundeath>SUNDEATH</sundeath>
-        <terrain>MOUNTAINS</terrain>
-        <coord x="380" y="-147" z="0"/>
-        <exit dir="south">
-            <to>15268</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <exit dir="east">
-            <to>15275</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <description>Onward through a deep cleft in the mountains, marches the pass. Sheer cliffs
-stand to either side, leaving only the narrowest of routes through which to
-travel, and the trail itself is almost lost amongst fallen rocks and debris. To
-the east the path begins a sharp descent, whilst bending southward it can only
-climb into the heights of the mountains.
-</description>
-        <contents>There is a lot of snow on the ground.
-</contents>
-    </room>
-    <room id="15268" server_id="4894342" name="The Redhorn Pass">
-        <area>the Redhorn Pass</area>
-        <align>NEUTRAL</align>
-        <portable>PORTABLE</portable>
-        <ridable>NOT_RIDABLE</ridable>
-        <sundeath>SUNDEATH</sundeath>
-        <terrain>MOUNTAINS</terrain>
-        <coord x="380" y="-151" z="0"/>
-        <exit dir="north">
-            <to>15267</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <exit dir="south">
-            <to>15271</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <description>The mountain face to the west is far too sheer for any traveller to climb, even
-ignoring the added difficulty of snow and ice most of the year. The Redhorn Pass
-ascends to the north, and climbs steeply upward to the south. Eastward a sheer
-drop-off makes an uninviting prospect. Looking up the steep slopes, a glimpse of
-the red rock peak can be seen which gives the mountain and its pass their names.
-</description>
-        <contents>There is a lot of snow on the ground.
-</contents>
-    </room>
     <room id="15269" server_id="4372093" name="The Redhorn Pass">
         <area>the Redhorn Pass</area>
         <align>NEUTRAL</align>
@@ -302617,7 +302567,7 @@ Down the near-drop southwest, a thin canyon winds down the mountain side.
         <terrain>MOUNTAINS</terrain>
         <coord x="380" y="-152" z="0"/>
         <exit dir="north">
-            <to>15268</to>
+            <to>721071</to>
             <exitflag>ROAD</exitflag>
         </exit>
         <exit dir="west">
@@ -302670,7 +302620,7 @@ south and east of you.
             <to>15274</to>
         </exit>
         <exit dir="west">
-            <to>15267</to>
+            <to>721075</to>
             <exitflag>ROAD</exitflag>
         </exit>
         <description>A steep and treacherous trail is carved into the mountain. It is extremely
@@ -303681,17 +303631,17 @@ A cockroach is scuttling across the floor carrying some debris.
 An emaciated warg, half-mad with hunger, is here.
 </contents>
     </room>
-    <room id="15324" server_id="9121913" name="A Small Cave">
+    <room id="15324" server_id="9121913" name="Small Cave">
         <area>the Redhorn Pass</area>
         <align>NEUTRAL</align>
         <light>DARK</light>
         <portable>PORTABLE</portable>
         <ridable>RIDABLE</ridable>
         <sundeath>NO_SUNDEATH</sundeath>
-        <terrain>MOUNTAINS</terrain>
-        <coord x="379" y="-142" z="0"/>
-        <exit dir="east">
-            <to>15327</to>
+        <terrain>CAVERN</terrain>
+        <coord x="379" y="-144" z="0"/>
+        <exit dir="north">
+            <to>721077</to>
         </exit>
         <exit dir="up">
             <to>15325</to>
@@ -303699,9 +303649,9 @@ An emaciated warg, half-mad with hunger, is here.
             <exitflag>FALL</exitflag>
         </exit>
         <description>This shallow cave shows signs of recent animal habitation. A cracked humanoid
-skull lies in one corner and various bones are scattered about. From the south
-wall a narrow tunnel climbs steeply. To the east a jagged opening leads out to
-the windy slopes of the misty mountains.
+skull lies in one corner and various bones are scattered about. The rough walls
+are streaked with moisture, and loose fragments of stone litter the uneven
+floor. An opening in the northern wall leads into another cavern.
 </description>
     </room>
     <room id="15325" server_id="7830564" name="A Steeply Descending Passage">
@@ -303724,56 +303674,6 @@ tunnel has covered the stairs in a layer of loose stones and dirt. The footing
 here is slippery and any movement will be treacherous.
 </description>
     </room>
-    <room id="15327" server_id="9893543" name="Mountain Trail">
-        <area>the Redhorn Pass</area>
-        <align>NEUTRAL</align>
-        <portable>PORTABLE</portable>
-        <ridable>RIDABLE</ridable>
-        <sundeath>SUNDEATH</sundeath>
-        <terrain>MOUNTAINS</terrain>
-        <coord x="380" y="-142" z="0"/>
-        <exit dir="south">
-            <to>15328</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <exit dir="west">
-            <to>15324</to>
-        </exit>
-        <description>The trail seems to fade out into the mountain side as it comes downslope from
-the west. South, the ground dips down into a small space of rock below an
-overhange visible even from here. The many tall trees are more abundant here
-than farther up the mountain, and look to continue to grow more numerous to the
-south.
-</description>
-        <contents>There is a lot of snow on the ground.
-</contents>
-    </room>
-    <room id="15328" server_id="29233" name="Mountain Trail">
-        <area>the Redhorn Pass</area>
-        <align>NEUTRAL</align>
-        <portable>PORTABLE</portable>
-        <ridable>RIDABLE</ridable>
-        <sundeath>SUNDEATH</sundeath>
-        <terrain>MOUNTAINS</terrain>
-        <coord x="380" y="-143" z="0"/>
-        <exit dir="north">
-            <to>15327</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <exit dir="east">
-            <to>15329</to>
-            <exitflag>ROAD</exitflag>
-        </exit>
-        <description>A tall outcropping of rock forms the western wall of this place; the slope down
-remains unclimbable. Only to the south and north would you be able to get up out
-of this bit of sheltered rock. Although they can be seen in the distance in
-almost all directions, there is an absence of trees here. Small tufts of rough
-grass show in the short summer, but at all other times no life seems to live
-here.
-</description>
-        <contents>There is a lot of snow on the ground.
-</contents>
-    </room>
     <room id="15329" server_id="719933" name="On a Hidden Trail">
         <area>the Redhorn Pass</area>
         <align>NEUTRAL</align>
@@ -303787,7 +303687,7 @@ here.
             <exitflag>ROAD</exitflag>
         </exit>
         <exit dir="west">
-            <to>15328</to>
+            <to>721076</to>
             <exitflag>ROAD</exitflag>
         </exit>
         <description>Nestled between tall mountain ridges, stony ledges and rocky overhangs, this
@@ -587314,2125 +587214,2078 @@ whispering in the leaves and not that the trees are whispering schemes against
 those who dare to walk under them.
 </description>
     </room>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="10241" y="-16046" z="0"/>
-        <text>GREY SPIDER</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="44462" y="-6181" z="0"/>
-        <text>Mithnaur the Dragon</text>
-    </marker>
+    <room id="721071" server_id="4894342" name="The Redhorn Pass">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-151" z="0"/>
+        <exit dir="north">
+            <to>721072</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <exit dir="south">
+            <to>15271</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <description>The mountain face to the west is far too sheer for any traveller to climb, even
+ignoring the added difficulty of snow and ice most of the year. The Redhorn Pass
+ascends to the north, and climbs steeply upward to the south. Eastward a sheer
+drop-off makes an uninviting prospect. Looking up the steep slopes, a glimpse of
+the red rock peak can be seen which gives the mountain and its pass their names.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
+    <room id="721072" server_id="10134076" name="The Redhorn Pass">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-150" z="0"/>
+        <exit dir="north">
+            <to>721073</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <exit dir="south">
+            <to>721071</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <description>The mountain face to the west is far too sheer for any traveller to climb, even
+ignoring the added difficulty of snow and ice most of the year. The Redhorn Pass
+ascends to the north, and climbs steeply upward to the south. Eastward a sheer
+drop-off makes an uninviting prospect. Looking up the steep slopes, a glimpse of
+the red rock peak can be seen which gives the mountain and its pass their names.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
+    <room id="721073" server_id="1535641" name="The Redhorn Pass">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-149" z="0"/>
+        <exit dir="north">
+            <to>721074</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <exit dir="south">
+            <to>721072</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <description>Sheer cliffs hem in the trail on either side, rising into insurmountable frozen
+crags to the west and dropping off sharply into the depths to the east.
+Following the spine of the mountain chain, the path winds northward and
+southward through deep drifts of snow. Far above, the crimson summit catches the
+light, standing sentinel over the treacherous route.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
+    <room id="721074" server_id="14925203" name="The Redhorn Pass">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-148" z="0"/>
+        <exit dir="north">
+            <to>721075</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <exit dir="south">
+            <to>721073</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <description>Framed by a vertical rock face to the west and a perilous drop to the east, the
+snow-choked trail offers only one viable direction of travel. It presses onward
+along the north-south axis of the range, forcing travellers to navigate steep
+grades buried in white. High above the path, jagged peaks of red stone pierce
+the sky.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
+    <room id="721075" server_id="5660169" name="The Redhorn Pass">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-147" z="0"/>
+        <exit dir="south">
+            <to>721074</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <exit dir="east">
+            <to>15275</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <description>Onward through a deep cleft in the mountains, marches the pass. Sheer cliffs
+stand to either side, leaving only the narrowest of routes through which to
+travel, and the trail itself is almost lost amongst fallen rocks and debris. To
+the east the path begins a sharp descent, whilst bending southward it can only
+climb into the heights of the mountains.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
+    <room id="721076" server_id="29233" name="Mountain Trail">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-143" z="0"/>
+        <exit dir="south">
+            <to>721078</to>
+        </exit>
+        <exit dir="east">
+            <to>15329</to>
+            <exitflag>ROAD</exitflag>
+        </exit>
+        <exit dir="west">
+            <to>721077</to>
+        </exit>
+        <description>A tall outcropping of rock forms the western wall of this place; the slope down
+remains unclimbable. Only to the south or west would you be able to get up out
+of this bit of sheltered rock. Although they can be seen in the distance in
+almost all directions, there is an absence of trees here. Small tufts of rough
+grass show in the short summer, but at all other times no life seems to live
+here.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
+    <room id="721077" server_id="6555236" name="Darkened Cave">
+        <area>the Redhorn Pass</area>
+        <light>DARK</light>
+        <terrain>CAVERN</terrain>
+        <coord x="379" y="-143" z="0"/>
+        <exit dir="south">
+            <to>15324</to>
+        </exit>
+        <exit dir="east">
+            <to>721076</to>
+        </exit>
+        <description>The cave extends into the mountain, its rough walls formed of dark, weathered
+stone. Jagged formations hang from the low ceiling, while patches of damp moss
+cling to the cracks and crevices. The uneven floor is strewn with loose stones
+and fragments of fallen rock. A faint, cold draught moves through the cavern,
+carrying the earthy scent of moisture and decay. Little light reaches the
+innermost recesses, leaving much of the cave in darkness. To the east a jagged
+opening leads out to the windy slopes of the Misty Mountains.
+</description>
+    </room>
+    <room id="721078" server_id="1901784" name="Beneath the Outcroppings">
+        <area>the Redhorn Pass</area>
+        <terrain>MOUNTAINS</terrain>
+        <coord x="380" y="-144" z="0"/>
+        <exit dir="north">
+            <to>721076</to>
+        </exit>
+        <description>Great shoulders of grey stone rise here from the mountain slope in broken
+outcroppings, their wind-worn faces darkened by age and weather. Narrow ledges
+and scattered boulders lie between the jutting rocks, while thin tufts of hardy
+grass cling to the stony ground. A chill mist drifts among the crags, veiling
+the higher heights of the Misty Mountains from sight.
+</description>
+        <contents>There is a lot of snow on the ground.
+</contents>
+    </room>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1136" y="-5566" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1149" y="-5962" z="0"/>
-        <text>AM</text>
+        <pos1 x="48487" y="-8751" z="0"/>
+        <text>skeleton with spearhead</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="13126" y="-19610" z="0"/>
-        <text>HIDDEN STAIRS</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1740" y="-5758" z="0"/>
-        <text>DM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40538" y="-4782" z="0"/>
-        <text>5</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="3307" y="-4141" z="0"/>
-        <text>way out to worn trail - seeswnw, to check all rooms - wwww</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="37835" y="-19340" z="0"/>
-        <text>one person only on bridge!</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="49288" y="-11877" z="0"/>
-        <text>Rostam</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="34610" y="-5307" z="0"/>
-        <text>Warrens</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="19840" y="-10047" z="0"/>
-        <text>Sign</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="17439" y="-12733" z="0"/>
-        <pos2 x="17399" y="-12840" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="46658" y="-9164" z="0"/>
-        <text>Guardian - loads noc pbs</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40551" y="-4634" z="0"/>
-        <text>5</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4274" y="-3800" z="0"/>
-        <text>from 2 out: nwn</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40684" y="-4453" z="0"/>
-        <text>out: spam s,w</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="13888" y="-21656" z="0"/>
-        <text>UMUK AREA</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="18905" y="-8160" z="0"/>
-        <text>Newbury</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="9436" y="-5046" z="0"/>
-        <text>Black Hill</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="19969" y="-6986" z="0"/>
-        <text>Druid</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="55417" y="-8298" z="0"/>
-        <text>Trees</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="42294" y="-5149" z="0"/>
-        <text>no flee!</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="1977" y="-5358" z="0"/>
-        <text>18 STR required to open.</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1455" y="-5758" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="41786" y="-14241" z="0"/>
-        <text>knock greatgates</text>
-    </marker>
-    <marker type="ARROW" class="ACTION">
-        <pos1 x="34489" y="-6428" z="0"/>
-        <pos2 x="34463" y="-6145" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="41618" y="-5673" z="0"/>
-        <text>Angurboda</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="11705" y="-18886" z="0"/>
-        <text>Shaghosh</text>
+        <pos1 x="17849" y="-7663" z="0"/>
+        <text>Witfurrows</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
         <pos1 x="20249" y="-8638" z="0"/>
         <text>all rooms: snwene</text>
     </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1540" y="-6254" z="0"/>
-        <text>VC</text>
-    </marker>
-    <marker type="LINE" class="COMMENT">
-        <pos1 x="30361" y="-6955" z="0"/>
-        <pos2 x="30365" y="-6627" z="0"/>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="9521" y="-15650" z="0"/>
-        <text>Way to CIRCLET place</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1645" y="-5566" z="0"/>
-        <text>DM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1240" y="-6450" z="0"/>
-        <text>MT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40263" y="-4382" z="0"/>
-        <text>6</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1442" y="-5860" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="53129" y="-7946" z="0"/>
-        <text>Trees</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="38819" y="-11840" z="0"/>
-        <text>Gukk</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="42265" y="-4165" z="0"/>
-        <text>HSB</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1626" y="-6150" z="0"/>
-        <text>WPs</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="55247" y="-9062" z="0"/>
-        <text>Webs! Fall damage.</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="44077" y="-17745" z="0"/>
-        <text>to enter elven homes: call, climb ladder (elf), or climb up (good climb needed)</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="39326" y="-20329" z="0"/>
-        <text>damage fall</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="3338" y="-5152" z="0"/>
-        <text>Carpenter</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="41689" y="-17951" z="0"/>
-        <text>Taurion - makes elven bows from orkish, just give it to him</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="48310" y="-10355" z="0"/>
-        <text>Azra-Zaira</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1434" y="-5658" z="0"/>
-        <text>WMT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="36442" y="-22213" z="0"/>
-        <text>FALL!!!</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="58179" y="-8342" z="0"/>
-        <text>hack bushes</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="37410" y="-15268" z="0"/>
-        <pos2 x="37835" y="-15046" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="-78" y="-10025" z="0"/>
-        <text>Sun pool (+5 ob)</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="34494" y="-6136" z="0"/>
-        <text>call open</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="26478" y="-8664" z="0"/>
-        <text>Barbaras</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="948" y="-9344" z="0"/>
-        <pos2 x="935" y="-9254" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="37626" y="-7969" z="0"/>
-        <text>FORD</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1736" y="-6656" z="0"/>
-        <text>BL</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="13724" y="-16052" z="0"/>
-        <text>SPECTYRE</text>
-    </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17457" y="-8841" z="0"/>
-        <text>Rushey</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1738" y="-5964" z="0"/>
-        <text>DSP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="12672" y="-21187" z="0"/>
-        <text>PANEL</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40451" y="-4382" z="0"/>
-        <text>8</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4130" y="-3891" z="0"/>
-        <text>3</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="847" y="-6056" z="0"/>
-        <text>TF</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="20106" y="-4469" z="0"/>
-        <text>Scarred (dagger quest)</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="14789" y="-8857" z="0"/>
-        <text>chocolates</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="44997" y="-11368" z="0"/>
-        <text>The log jam is not permanent, it will vanish at times. Perhaps seasonal?</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="8450" y="-4250" z="0"/>
-        <text>rat infestation</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="20249" y="-8491" z="0"/>
-        <text>In the bushes:</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="34480" y="-16573" z="0"/>
-        <text>loads branch</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="30657" y="-24658" z="0"/>
-        <text>Broghha</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="28332" y="-17087" z="0"/>
-        <text>Amanrandil</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="25567" y="-8472" z="0"/>
-        <text>high climb needed</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40676" y="-4857" z="0"/>
-        <text>out: spam e,w</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="851" y="-6347" z="0"/>
-        <text>BP</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="33839" y="-13268" z="0"/>
-        <text>Bruzhor</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="34416" y="-20287" z="-2"/>
-        <text>Unqalóme</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="840" y="-5752" z="0"/>
-        <text>MT</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="12401" y="-17381" z="0"/>
+        <pos1 x="11359" y="-17360" z="0"/>
         <text>MAHAL'S WAY</text>
     </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="945" y="-6354" z="0"/>
-        <text>SR</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="50332" y="-6051" z="0"/>
-        <text>Honey Village</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40455" y="-4634" z="0"/>
-        <text>4</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="51904" y="-5485" z="0"/>
-        <text>Ingrove</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="44397" y="-3342" z="0"/>
-        <text>Zaugurz Orc Caves (ZOC)</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="631" y="-9937" z="0"/>
-        <text>Create focus</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="19859" y="-14233" z="0"/>
-        <text>Spirit Knight</text>
-    </marker>
-    <marker type="LINE" class="MOB">
-        <pos1 x="1496" y="-6598" z="0"/>
-        <pos2 x="961" y="-6766" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="932" y="-6254" z="0"/>
-        <text>DkP</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="47847" y="-15074" z="0"/>
-        <text>Throulhuk</text>
-    </marker>
     <marker type="TEXT" class="OBJECT">
-        <pos1 x="32630" y="-20560" z="0"/>
-        <text>Vellum scroll</text>
+        <pos1 x="13870" y="-16166" z="0"/>
+        <text>(fine silvery star)</text>
     </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="19563" y="-1850" z="0"/>
-        <text>Kraken (and tentacles)</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1445" y="-6447" z="0"/>
-        <text>MT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1542" y="-6152" z="0"/>
-        <text>TP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1540" y="-5960" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17163" y="-8060" z="0"/>
-        <text>Woodhall</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="881" y="-8751" z="0"/>
-        <text>Star pool (spell)</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="347" y="-6245" z="0"/>
-        <text>Lair - Lair of the Spiders</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1242" y="-6256" z="0"/>
-        <text>MP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40553" y="-3859" z="0"/>
-        <text>Blood Wight key</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1349" y="-6550" z="0"/>
-        <text>WP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="27587" y="-8279" z="0"/>
-        <text>Dark Clump in the trees</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="57300" y="-5672" z="0"/>
-        <text>Mirkwood Morass</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="14442" y="-19552" z="0"/>
-        <text>MORGUL BLADE AREA</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1036" y="-5658" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38349" y="-7486" z="0"/>
-        <text>6</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="35946" y="-16675" z="0"/>
-        <text>3</text>
+        <pos1 x="48821" y="-3478" z="0"/>
+        <text>Narv</text>
     </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="57059" y="-6357" z="0"/>
-        <text>Durbûk-urdan</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="849" y="-6156" z="0"/>
-        <text>DF</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1045" y="-5956" z="0"/>
-        <text>AM</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="16229" y="-7653" z="0"/>
-        <text>Harle</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="18975" y="-11658" z="0"/>
-        <text>sign -&gt; hatch: e s w e</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="9742" y="-16052" z="0"/>
-        <text>Bulag Area</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="36270" y="-15671" z="0"/>
-        <text>West Moria gates (say 'friend' to enter)</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="17433" y="-12839" z="0"/>
-        <text>pillar room</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38349" y="-7401" z="0"/>
-        <text>5</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="46837" y="-5230" z="0"/>
-        <pos2 x="46926" y="-5101" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="59431" y="-5815" z="0"/>
-        <text>Altar</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1332" y="-5862" z="0"/>
-        <text>WMT</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="6064" y="-3752" z="0"/>
-        <pos2 x="6045" y="-3665" z="0"/>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="52258" y="-12981" z="0"/>
-        <text>out via branches</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="25470" y="-8568" z="0"/>
-        <pos2 x="25565" y="-8657" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="24324" y="-19456" z="0"/>
-        <text>Ilusionist</text>
+        <pos1 x="33621" y="-22153" z="0"/>
+        <text>Yerik the Sage</text>
     </marker>
     <marker type="TEXT" class="MOB">
         <pos1 x="37000" y="-13117" z="0"/>
         <text>Bhogh</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1345" y="-6158" z="0"/>
-        <text>NP</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="37411" y="-15266" z="0"/>
-        <pos2 x="37459" y="-15059" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="54500" y="-7335" z="0"/>
-        <text>Vurgl</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="46171" y="-17174" z="0"/>
-        <text>Rikurr</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="22482" y="-7102" z="0"/>
-        <text>to Bill Ferny</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1449" y="-6647" z="0"/>
-        <text>EDL</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1230" y="-5862" z="0"/>
-        <text>WMT</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="51376" y="-3581" z="0"/>
-        <text>ebon wraith</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="44926" y="-13375" z="0"/>
-        <text>Offa</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="39938" y="-4174" z="0"/>
-        <text>Ghostly Captain</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="12385" y="-24648" z="0"/>
-        <text>worms up, lure them d</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="55159" y="-7659" z="0"/>
-        <text>random exits</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="21187" y="-7461" z="0"/>
-        <text>Archet</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="32632" y="-20693" z="0"/>
-        <text>put star hole</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="12001" y="-21564" z="0"/>
-        <text>MUSTERING STAIRS</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="14220" y="-7952" z="0"/>
-        <text>Great Smials</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="32387" y="-22691" z="0"/>
-        <text>BHSB</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40186" y="-4646" z="0"/>
-        <text>1</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="15863" y="-7030" z="0"/>
-        <text>Hobbiton</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="36799" y="-16250" z="0"/>
-        <text>Crazed dwarf</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="17582" y="-11715" z="0"/>
-        <text>DD SEES DD ESS</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="33666" y="-20243" z="0"/>
-        <text>Liche</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="36738" y="-16967" z="0"/>
-        <text>6</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1245" y="-6152" z="0"/>
-        <text>LP</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="38169" y="-10560" z="0"/>
-        <text>Mrak</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="42634" y="-4253" z="0"/>
-        <text>Blood Wight</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1402" y="-8662" z="0"/>
-        <text>Ferry</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="46544" y="-4913" z="0"/>
-        <text>Noc entrance via slab</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1147" y="-5862" z="0"/>
-        <text>AM</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="9105" y="-17668" z="0"/>
-        <text>packrat key - circlet/crown</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38232" y="-7486" z="0"/>
-        <text>7</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1036" y="-5764" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="38915" y="-4876" z="0"/>
-        <text>Hillmen Village</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4274" y="-3737" z="0"/>
-        <text>from 1 out: n</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1647" y="-6352" z="0"/>
-        <text>UL</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="19301" y="-8450" z="0"/>
-        <text>Stock</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="37521" y="-13719" z="0"/>
-        <text>Sage</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1740" y="-5662" z="0"/>
-        <text>DM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40361" y="-4634" z="0"/>
-        <text>3</text>
-    </marker>
-    <marker type="LINE" class="COMMENT">
-        <pos1 x="30250" y="-7021" z="0"/>
-        <pos2 x="30340" y="-6638" z="0"/>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="2758" y="-8184" z="0"/>
-        <text>Ferry</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="45908" y="-11885" z="0"/>
-        <text>Luxzúm</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="11003" y="-20587" z="0"/>
-        <text>CARVEN CROSSROAD</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="28878" y="-18758" z="0"/>
-        <text>steel shafted lance</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="49" y="-9249" z="0"/>
-        <text>Istari quest</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="34586" y="-5766" z="0"/>
-        <text>hatch - noflee!!!</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="38295" y="-20976" z="0"/>
-        <text>lever jar</text>
-    </marker>
-    <marker type="LINE" class="GENERIC">
-        <pos1 x="20352" y="-8045" z="0"/>
-        <pos2 x="20757" y="-8409" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="31282" y="-17104" z="0"/>
-        <text>corpses from cliff dts go to here!!!</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="60831" y="-6972" z="0"/>
-        <text>Broodmother</text>
-    </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="37139" y="-20435" z="0"/>
-        <pos2 x="37016" y="-20038" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="21086" y="-12076" z="0"/>
-        <text>FGC spirit</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="706" y="-6828" z="0"/>
-        <text>Spiders Lair (3 x great dark spider, one loads key)</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1232" y="-5658" z="0"/>
-        <text>WMT</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="44222" y="-7678" z="0"/>
-        <text>out via crack</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="34614" y="-8390" z="0"/>
-        <text>knock sturdydoor to enter</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="35103" y="-17043" z="0"/>
-        <text>going w or d without good climb leads to fall to bears and -100hp</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38169" y="-21635" z="0"/>
-        <text>not really maze</text>
-    </marker>
-    <marker type="ARROW" class="PLACE">
-        <pos1 x="12670" y="-8325" z="0"/>
-        <pos2 x="12482" y="-8155" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1040" y="-6250" z="0"/>
-        <text>DkP</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="28943" y="-18359" z="0"/>
-        <text>bandit leader</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4030" y="-3991" z="0"/>
-        <text>2</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="12380" y="-20662" z="0"/>
-        <text>MUSTERING STAIRS</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="57017" y="-8563" z="0"/>
-        <text>Ghâgul</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="37457" y="-6249" z="0"/>
-        <pos2 x="37432" y="-6131" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="17654" y="-12435" z="0"/>
-        <text>Wight Lord</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="42724" y="-4632" z="0"/>
-        <text>loads branch</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="23934" y="-5660" z="0"/>
-        <text>Gilded ghost</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1634" y="-6252" z="0"/>
-        <text>DWF</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1742" y="-6064" z="0"/>
-        <text>TP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="20249" y="-8591" z="0"/>
-        <text>to Bree: nnn</text>
+        <pos1 x="1342" y="-6252" z="0"/>
+        <text>WC</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
         <pos1 x="3830" y="-3791" z="0"/>
         <text>1</text>
     </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="7967" y="-5967" z="0"/>
-        <text>marred wedding ring</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="52549" y="-15556" z="0"/>
-        <text>Magus</text>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1149" y="-5962" z="0"/>
+        <text>AM</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="36348" y="-16675" z="0"/>
-        <text>8</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="12458" y="-22615" z="0"/>
-        <text>Balrog</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="47256" y="-14253" z="0"/>
-        <text>Cloud of Black, Icy Shards</text>
-    </marker>
-    <marker type="LINE" class="LOCALITY">
-        <pos1 x="18333" y="-11366" z="0"/>
-        <pos2 x="19085" y="-11616" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="26603" y="-5662" z="0"/>
-        <text>ENTER DK AREA</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="33032" y="-25558" z="0"/>
-        <text>Eyot in the Isen</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="54457" y="-8254" z="0"/>
-        <text>exits change over time</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17778" y="-9469" z="0"/>
-        <text>Maggot's farm</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1449" y="-6250" z="0"/>
-        <text>VC</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="18990" y="-8958" z="0"/>
-        <text>to wandering path</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="18646" y="-5659" z="0"/>
-        <text>Dwaling</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="35309" y="-10835" z="0"/>
-        <text>Osbert</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="25004" y="-5976" z="0"/>
-        <text>Angrim</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="19417" y="-7870" z="0"/>
-        <text>Wandering Path</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="9128" y="-16120" z="0"/>
-        <text>ICEWALL (portable, eagle)</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="33743" y="-25249" z="0"/>
-        <text>Rengold the Bard</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1449" y="-6356" z="0"/>
-        <text>MC</text>
-    </marker>
-    <marker type="ARROW" class="ACTION">
-        <pos1 x="36120" y="-15946" z="0"/>
-        <pos2 x="36253" y="-15671" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="12955" y="-8531" z="0"/>
-        <text>Michel Delving</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="50661" y="-6400" z="0"/>
-        <text>Home of Beorn</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="647" y="-5550" z="0"/>
-        <text>ST</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38438" y="-7569" z="0"/>
-        <text>8</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="58118" y="-5661" z="0"/>
-        <text>Kral the Zaugurz scout</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="34624" y="-11324" z="0"/>
-        <text>place to 'corrupt' items</text>
-    </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="46540" y="-6943" z="0"/>
-        <pos2 x="46400" y="-6868" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="35953" y="-16971" z="0"/>
-        <text>4</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="33629" y="-19481" z="0"/>
-        <text>lift</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="42360" y="-17460" z="0"/>
-        <pos2 x="42170" y="-17663" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="36736" y="-16679" z="0"/>
-        <text>7</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="46335" y="-16075" z="0"/>
-        <text>Lazrria</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="940" y="-6450" z="0"/>
-        <text>LT</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="39574" y="-5024" z="0"/>
-        <text>Strange Black Helmet</text>
-    </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="50894" y="-2776" z="0"/>
-        <pos2 x="51179" y="-2795" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="46078" y="-4398" z="0"/>
-        <text>load branch</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="48821" y="-3478" z="0"/>
-        <text>Narv</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="-58" y="-9349" z="0"/>
-        <pos2 x="27" y="-9244" z="0"/>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="12532" y="-8152" z="0"/>
-        <text>Hermit stones</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="34718" y="-22888" z="0"/>
-        <text>Throkrath</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="8380" y="-20568" z="0"/>
-        <text>WEST GATE MORIA</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="32553" y="-22847" z="0"/>
-        <text>battering ram</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="20451" y="-15281" z="0"/>
-        <text>pick to dig in SK</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="949" y="-5962" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="442" y="-5847" z="0"/>
-        <text>BC - Bottom of the Chute</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="37375" y="-20056" z="0"/>
-        <text>Ent</text>
-    </marker>
-    <marker type="TEXT" class="HERB">
-        <pos1 x="8150" y="-7350" z="0"/>
-        <text>hawkweed</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="33161" y="-16662" z="0"/>
-        <text>to Tall Orc</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="26578" y="-6264" z="0"/>
-        <text>AFTER ENTERING MIROR</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="41018" y="-17468" z="0"/>
-        <text>flask, rope, wafer</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="837" y="-8956" z="0"/>
-        <pos2 x="856" y="-8742" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="29008" y="-19042" z="0"/>
-        <text>Ost-in-Edhil</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="351" y="-6347" z="0"/>
-        <text>SC - Storage Chamber</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="50242" y="-6772" z="0"/>
-        <text>Small Village</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40232" y="-5040" z="0"/>
-        <text>1</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="22320" y="-3589" z="0"/>
-        <text>Alcove</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="20460" y="-3866" z="0"/>
-        <text>shadow lore</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38547" y="-7694" z="0"/>
-        <text>3</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="438" y="-5939" z="0"/>
-        <text>BMS - entrance</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="35362" y="-13178" z="0"/>
-        <text>loads branch</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="342" y="-6147" z="0"/>
-        <text>EDL - Entrance of Dark Lair</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="18975" y="-11695" z="0"/>
-        <text>hatch -&gt; sign: w n e s</text>
-    </marker>
-    <marker type="ARROW" class="ACTION">
-        <pos1 x="3250" y="-6680" z="0"/>
-        <pos2 x="3354" y="-6464" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="58423" y="-4866" z="0"/>
-        <text>Dark Cave</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="48487" y="-8751" z="0"/>
-        <text>skeleton with spearhead</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="50812" y="-14838" z="0"/>
-        <text>search exit</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="17359" y="-9545" z="0"/>
-        <text>&quot;hermit&quot;</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="56839" y="-7457" z="0"/>
-        <text>Werewolves</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1145" y="-6445" z="0"/>
-        <text>WtT</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="34624" y="-16879" z="0"/>
-        <pos2 x="35072" y="-17048" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1238" y="-5964" z="0"/>
-        <text>CM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="547" y="-5554" z="0"/>
-        <text>TS</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4272" y="-3935" z="0"/>
-        <text>from 4 out: swn</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="36197" y="-14639" z="0"/>
-        <text>Khuzur</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="46723" y="-6953" z="0"/>
-        <text>Nagash</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1153" y="-5760" z="0"/>
-        <text>WT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="6875" y="-9917" z="0"/>
-        <text>Find safe passage over bridges</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="36134" y="-6082" z="0"/>
-        <text>dark broadsword and shield</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40332" y="-4784" z="0"/>
-        <text>7</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1736" y="-6152" z="0"/>
-        <text>WF</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1842" y="-5856" z="0"/>
-        <text>NH</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1545" y="-5858" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="10210" y="-8077" z="0"/>
-        <text>Aldereon</text>
-    </marker>
-    <marker type="ARROW" class="LOCALITY">
-        <pos1 x="17180" y="-8095" z="0"/>
-        <pos2 x="17490" y="-8355" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="32218" y="-20339" z="0"/>
-        <text>loads branch</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="19847" y="-14285" z="0"/>
-        <text>to enter say 'open durin'</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="35456" y="-12951" z="0"/>
-        <pos2 x="35323" y="-13181" z="0"/>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="23284" y="-7866" z="0"/>
-        <text>OER by Rock</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="57634" y="-5833" z="0"/>
-        <text>Spiders block exit</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40530" y="-4726" z="0"/>
-        <text>GC OUT: WS EW</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="43797" y="-3828" z="0"/>
-        <text>Ice Demon</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="13740" y="-17083" z="0"/>
-        <text>SPECTYRE</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="50516" y="-5854" z="0"/>
-        <text>Honburg</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17849" y="-7663" z="0"/>
-        <text>Witfurrows</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="24633" y="-5781" z="0"/>
-        <text>Sulien</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="34771" y="-11183" z="0"/>
-        <text>Poxúk</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1147" y="-6154" z="0"/>
-        <text>LP</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="19643" y="-10110" z="0"/>
-        <pos2 x="19763" y="-9952" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1242" y="-5764" z="0"/>
-        <text>WT</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="37497" y="-18362" z="0"/>
-        <text>Jeraton</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="936" y="-5566" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="440" y="-6047" z="0"/>
-        <text>DC - Dark Corner</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="17837" y="-11358" z="0"/>
-        <text>to waterfall</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="37345" y="-15319" z="0"/>
-        <text>move drain!!!</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="39292" y="-14567" z="0"/>
-        <text>ferocious reptile maze</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="842" y="-5658" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40365" y="-4382" z="0"/>
-        <text>7</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="9380" y="-18981" z="0"/>
-        <text>BOULDERS - 150hps</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="52525" y="-14057" z="0"/>
-        <text>sad troll mother</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1742" y="-5564" z="0"/>
+        <pos1 x="1740" y="-5856" z="0"/>
         <text>DM</text>
     </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17134" y="-7747" z="0"/>
-        <text>Frogmorton</text>
-    </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="32251" y="-6260" z="0"/>
-        <text>Scaly Beast - like 20 muddled rooms!</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="52929" y="-8007" z="0"/>
-        <text>randoms</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="2370" y="-7426" z="0"/>
-        <text>Forlond</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="50243" y="-13766" z="0"/>
-        <text>Druidess</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="18063" y="-8852" z="0"/>
-        <text>Standelf</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="32747" y="-17750" z="0"/>
-        <text>to Wyrdda</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40338" y="-5038" z="0"/>
-        <text>2</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="10297" y="-4572" z="0"/>
-        <text>Gandalf Intro</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1340" y="-6352" z="0"/>
-        <text>BP</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="56360" y="-6885" z="0"/>
-        <text>Frychra</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="33529" y="-20074" z="0"/>
-        <text>bottom level</text>
-    </marker>
-    <marker type="ARROW" class="ACTION">
-        <pos1 x="32044" y="-22739" z="0"/>
-        <pos2 x="32227" y="-22640" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="947" y="-5862" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1036" y="-5566" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="9072" y="-15393" z="0"/>
-        <text>Patrol comes until here</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="55814" y="-8685" z="0"/>
-        <text>oil in crate</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="61126" y="-6160" z="0"/>
-        <text>Urumûrk</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1449" y="-5566" z="0"/>
-        <text>DT</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="40857" y="-6084" z="0"/>
-        <text>Pineforest</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="5422" y="-6582" z="0"/>
-        <text>Elostirion</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1545" y="-5566" z="0"/>
-        <text>DT</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="8573" y="-6849" z="0"/>
-        <text>ratty moneybag</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="38860" y="-9208" z="0"/>
-        <text>Brolg</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="13230" y="-20677" z="0"/>
-        <text>DURIN BRIDGE</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="37499" y="-18043" z="0"/>
-        <text>Berel</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="16628" y="-8845" z="0"/>
-        <text>Tanner Maze</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="847" y="-5954" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4274" y="-3866" z="0"/>
-        <text>from 3 out: wwn</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="54818" y="-7470" z="0"/>
-        <text>Spiders, random exits</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1134" y="-5658" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="35004" y="-4452" z="0"/>
-        <text>opening - noflee !!!</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="44697" y="-7765" z="0"/>
-        <text>New Orc Caves (NOC)</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="7511" y="-8460" z="0"/>
-        <text>Robbers Haven</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="46953" y="-5100" z="0"/>
-        <text>loads branch</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1540" y="-6356" z="0"/>
-        <text>MC</text>
+        <pos1 x="32749" y="-17268" z="0"/>
+        <text>to Tall Orc</text>
     </marker>
     <marker type="ARROW" class="GENERIC">
-        <pos1 x="30685" y="-17737" z="0"/>
-        <pos2 x="31259" y="-17111" z="0"/>
+        <pos1 x="17439" y="-12733" z="0"/>
+        <pos2 x="17399" y="-12840" z="0"/>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1345" y="-5764" z="0"/>
-        <text>WT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="49015" y="-17033" z="0"/>
-        <text>Hidden island</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="245" y="-6450" z="0"/>
-        <text>SR - a Suply Room within the Mine</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17127" y="-10990" z="0"/>
-        <text>Wight Lord zone</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="33250" y="-19739" z="0"/>
-        <text>top level</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="21542" y="-2761" z="0"/>
-        <text>Fornost</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1345" y="-6450" z="0"/>
+        <pos1 x="840" y="-5752" z="0"/>
         <text>MT</text>
     </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="26336" y="-18918" z="0"/>
-        <text>Master Assassin</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="38522" y="-11022" z="0"/>
-        <text>Washmhûrz</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="9388" y="-15441" z="0"/>
-        <text>AZGHAL WAY</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="9876" y="-16981" z="0"/>
-        <text>worms</text>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="50155" y="-5544" z="0"/>
-        <text>Old Hobbit Mill</text>
-    </marker>
-    <marker type="ARROW" class="ACTION">
-        <pos1 x="38952" y="-19936" z="0"/>
-        <pos2 x="39133" y="-19813" z="0"/>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38349" y="-7486" z="0"/>
+        <text>6</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="36345" y="-16971" z="0"/>
-        <text>5</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="25905" y="-16064" z="0"/>
-        <pos2 x="25840" y="-16640" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="48984" y="-5094" z="0"/>
-        <text>Waulfa</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="31839" y="-16647" z="0"/>
-        <text>Dwarven Overseer</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="51653" y="-7744" z="0"/>
-        <text>DT up</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="-58" y="-9970" z="0"/>
-        <pos2 x="43" y="-9871" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="22361" y="-2550" z="0"/>
-        <text>Witch</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="24264" y="-8560" z="0"/>
-        <text>Archet</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="35982" y="-16066" z="0"/>
-        <text>Kraken (and tentacles)</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="30078" y="-17181" z="0"/>
-        <text>Cinard the thief</text>
+        <pos1 x="40553" y="-4382" z="0"/>
+        <text>9</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
         <pos1 x="18976" y="-8558" z="0"/>
         <text>Bucklebury</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="17641" y="-7035" z="0"/>
-        <text>Scary</text>
+        <pos1 x="13974" y="-20564" z="0"/>
+        <text>EAST GATE MORIA</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="845" y="-6247" z="0"/>
-        <text>BP</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="2045" y="-8769" z="0"/>
-        <text>White Ship</text>
+        <pos1 x="44222" y="-16125" z="0"/>
+        <text>rent place up</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1342" y="-6252" z="0"/>
-        <text>WC</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="41040" y="-4551" z="0"/>
-        <text>Dark Tower</text>
-    </marker>
-    <marker type="ARROW" class="PLACE">
-        <pos1 x="23339" y="-7750" z="0"/>
-        <pos2 x="23270" y="-7867" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="3069" y="-8333" z="0"/>
-        <text>Harlond</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="938" y="-5760" z="0"/>
-        <text>MT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1447" y="-5962" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="12187" y="-23651" z="0"/>
-        <text>Disables all lightsources (for a short time) upon entrance.</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="11359" y="-17360" z="0"/>
-        <text>MAHAL'S WAY</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1140" y="-6358" z="0"/>
-        <text>DP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1440" y="-6556" z="0"/>
-        <text>CT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="60156" y="-7471" z="0"/>
-        <text>Mine</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="7721" y="-5794" z="0"/>
-        <text>Way Station</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="57561" y="-6183" z="0"/>
-        <text>Shabarakh</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="30129" y="-6582" z="0"/>
-        <text>web here, burn it with natural firesource</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="30504" y="-6826" z="0"/>
-        <text>Mormaeg</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="2070" y="-6760" z="0"/>
-        <text>BC</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="46429" y="-6861" z="0"/>
-        <text>Sad Farmer's kids</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="6059" y="-3664" z="0"/>
-        <text>pull chain</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="23390" y="-17557" z="0"/>
-        <text>Malardil</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="13228" y="-17152" z="0"/>
-        <text>commanding orc</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="12486" y="-23721" z="0"/>
-        <text>Hshkhlahk</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="20660" y="-8445" z="0"/>
-        <text>fissures -&gt; hatch: 2s, e, n, w, s, e,  n, 3e</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1647" y="-6062" z="0"/>
-        <text>TP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1138" y="-6256" z="0"/>
-        <text>LP</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="19847" y="-1143" z="0"/>
-        <text>Old Fornost Castle</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="942" y="-6060" z="0"/>
-        <text>CI</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="3870" y="-3639" z="0"/>
-        <text>Maze</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="18785" y="-9207" z="0"/>
-        <text>Old Forest</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="11678" y="-9345" z="0"/>
-        <text>Greenholm</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="28696" y="-6748" z="0"/>
-        <text>Wight Captain</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="25472" y="-8570" z="0"/>
-        <pos2 x="25659" y="-8657" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="36343" y="-16372" z="0"/>
-        <text>1</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="27554" y="-8279" z="0"/>
-        <pos2 x="27235" y="-8159" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1640" y="-5862" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4274" y="-3995" z="0"/>
-        <text>from 5 out: wn</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1047" y="-6356" z="0"/>
-        <text>DP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="52303" y="-7320" z="0"/>
-        <text>random exits</text>
-    </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="39047" y="-20446" z="0"/>
-        <pos2 x="39162" y="-20530" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="2346" y="-4038" z="0"/>
-        <text>Blue Mountains</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="25730" y="-8372" z="0"/>
-        <text>Necromancer zone</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="25453" y="-8539" z="0"/>
-        <text>randoms</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1542" y="-5658" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="32213" y="-23080" z="0"/>
-        <text>Tower pops dark or white</text>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="637" y="-8594" z="0"/>
-        <text>Valinor</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="37410" y="-15266" z="0"/>
-        <pos2 x="37272" y="-15063" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1349" y="-5566" z="0"/>
-        <text>DT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1140" y="-6062" z="0"/>
-        <text>ST</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="34860" y="-3062" z="0"/>
-        <text>Squaretooth</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1245" y="-6064" z="0"/>
-        <text>NP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1645" y="-5662" z="0"/>
-        <text>DM</text>
-    </marker>
-    <marker type="TEXT" class="HERB">
-        <pos1 x="9606" y="-6955" z="0"/>
-        <text>anemone</text>
-    </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="37333" y="-20238" z="0"/>
-        <pos2 x="37357" y="-20047" z="0"/>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="31850" y="-20563" z="0"/>
-        <pos2 x="32195" y="-20342" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="61199" y="-5352" z="0"/>
-        <text>Orgolk</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="21184" y="-7665" z="0"/>
-        <text>Staddle</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="9721" y="-23788" z="0"/>
-        <text>worms</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1545" y="-6556" z="0"/>
-        <text>Lair</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="15873" y="-8436" z="0"/>
-        <text>Tuckborough</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="32109" y="-22619" z="0"/>
-        <text>pull lever from inside</text>
+        <pos1 x="1345" y="-5764" z="0"/>
+        <text>WT</text>
     </marker>
     <marker type="TEXT" class="PLACE">
         <pos1 x="2961" y="-7991" z="0"/>
         <text>The Grey Havens</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1334" y="-5658" z="0"/>
-        <text>WMT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38436" y="-7788" z="0"/>
-        <text>1</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1342" y="-6062" z="0"/>
-        <text>NP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="7454" y="-4476" z="0"/>
-        <text>loads rope</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="45949" y="-4557" z="0"/>
-        <pos2 x="46051" y="-4395" z="0"/>
-    </marker>
-    <marker type="ARROW" class="ACTION">
-        <pos1 x="34273" y="-8305" z="0"/>
-        <pos2 x="34600" y="-8373" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="51196" y="-2794" z="0"/>
-        <text>Eblees</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="25947" y="-16062" z="0"/>
-        <text>timed DT !!!</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="50021" y="-18259" z="0"/>
-        <text>out via backway</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="13974" y="-20564" z="0"/>
-        <text>EAST GATE MORIA</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="450" y="-9847" z="0"/>
-        <pos2 x="595" y="-9923" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="21720" y="-1252" z="0"/>
-        <text>Fornost</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="22330" y="-2737" z="0"/>
-        <text>(seeing lore)</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="36574" y="-21830" z="0"/>
-        <pos2 x="36417" y="-22213" z="0"/>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="39154" y="-19801" z="0"/>
-        <text>dont kill just remove poison roots</text>
-    </marker>
-    <marker type="ARROW" class="LOCALITY">
-        <pos1 x="18957" y="-8127" z="0"/>
-        <pos2 x="18853" y="-7957" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="645" y="-5458" z="0"/>
-        <text>ST</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="10198" y="-6854" z="0"/>
-        <text>White Tower</text>
-    </marker>
-    <marker type="LINE" class="GENERIC">
-        <pos1 x="19333" y="-11359" z="0"/>
-        <pos2 x="19085" y="-11621" z="0"/>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1734" y="-6254" z="0"/>
-        <text>DTF</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="48435" y="-8339" z="0"/>
-        <pos2 x="48456" y="-8756" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="39065" y="-19950" z="0"/>
-        <text>spider area</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="17121" y="-7657" z="0"/>
-        <text>Harle</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="53816" y="-6756" z="0"/>
-        <text>Rahku</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="50910" y="-3569" z="0"/>
-        <text>fall !!!</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
         <pos1 x="37457" y="-6126" z="0"/>
         <text>canyon floor - corpses from DT are here!</text>
     </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="51657" y="-6762" z="0"/>
-        <text>chunk of metal</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="37525" y="-14432" z="0"/>
-        <text>Huge white bear</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="4030" y="-3735" z="0"/>
-        <text>4</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="34666" y="-22030" z="0"/>
-        <text>damage on opening</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="11863" y="-20583" z="0"/>
-        <text>DURINS WAY</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="847" y="-5862" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="2934" y="-6284" z="0"/>
-        <text>Mystical ring</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="9678" y="-6746" z="0"/>
-        <text>one-eyed wolf</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="21387" y="-7565" z="0"/>
-        <text>Combe</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="4920" y="-3883" z="0"/>
-        <text>Amon Othar</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="9159" y="-18591" z="0"/>
-        <text>kinda safe room</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="55572" y="-7544" z="0"/>
-        <text>w e w</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="37022" y="-4175" z="0"/>
-        <text>daylight here</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1038" y="-5864" z="0"/>
-        <text>OM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="930" y="-5658" z="0"/>
-        <text>BMS</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1740" y="-5856" z="0"/>
-        <text>DM</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40186" y="-4553" z="0"/>
-        <text>2</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1047" y="-6064" z="0"/>
-        <text>ST</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="58982" y="-5688" z="0"/>
-        <text>Black Pool</text>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="27417" y="-17058" z="0"/>
-        <text>Great Causeway</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="35253" y="-21173" z="0"/>
-        <text>Treebeard</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="838" y="-5566" z="0"/>
-        <text>ODT</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="26626" y="-6791" z="0"/>
-        <text>CHOSE A PATH - w s e</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1845" y="-5947" z="0"/>
-        <text>CC</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="38365" y="-8355" z="0"/>
-        <text>Ohurk Chief</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="31052" y="-24855" z="0"/>
-        <text>Wulfston</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="49831" y="-13447" z="0"/>
-        <text>Fell Drake</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="26936" y="-6077" z="0"/>
-        <text>MAZE - libram</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="33693" y="-8361" z="0"/>
-        <text>Bill, Bert, Tom</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="21641" y="-12261" z="0"/>
-        <text>BIG John</text>
+    <marker type="LINE" class="COMMENT">
+        <pos1 x="30250" y="-7021" z="0"/>
+        <pos2 x="30340" y="-6638" z="0"/>
     </marker>
     <marker type="ARROW" class="GENERIC">
-        <pos1 x="43068" y="-4755" z="0"/>
-        <pos2 x="42776" y="-4629" z="0"/>
+        <pos1 x="35456" y="-12951" z="0"/>
+        <pos2 x="35323" y="-13181" z="0"/>
     </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="12601" y="-20388" z="0"/>
-        <text>Karcarak</text>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="7511" y="-8460" z="0"/>
+        <text>Robbers Haven</text>
     </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="7902" y="-5491" z="0"/>
-        <text>Hermit</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="47621" y="-12459" z="0"/>
-        <text>loads branch</text>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="13126" y="-19610" z="0"/>
+        <text>HIDDEN STAIRS</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1545" y="-6058" z="0"/>
+        <pos1 x="1542" y="-6152" z="0"/>
         <text>TP</text>
     </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="36572" y="-16375" z="0"/>
-        <text>dwarven skeleton (eq loads inside)</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="41624" y="-14875" z="0"/>
-        <text>Fletcher</text>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36736" y="-16679" z="0"/>
+        <text>7</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="947" y="-6160" z="0"/>
-        <text>CP</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="50707" y="-12358" z="0"/>
-        <text>Morgundul Encampment</text>
+        <pos1 x="1245" y="-6064" z="0"/>
+        <text>NP</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="40532" y="-4651" z="0"/>
-        <text>GC IN: NS EE NE SN EW</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="34445" y="-20048" z="0"/>
-        <text>Unqalóme Area</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="41587" y="-12843" z="0"/>
-        <text>Celeborn</text>
-    </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="35910" y="-16058" z="0"/>
-        <pos2 x="35961" y="-16065" z="0"/>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="48311" y="-11180" z="0"/>
-        <text>Niuldor the Herbalist</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="24155" y="-5377" z="0"/>
-        <text>Mewlip Cave</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="20620" y="-13571" z="0"/>
-        <text>Morthan Blacksoul</text>
+        <pos1 x="35526" y="-6228" z="0"/>
+        <text>slab</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="19622" y="-10139" z="0"/>
-        <text>hunting place</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="47218" y="-16464" z="0"/>
-        <text>small elven bag</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="10442" y="-16593" z="0"/>
-        <text>BULAG AREA</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="51323" y="-4297" z="0"/>
-        <text>Ushurg</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1936" y="-5864" z="0"/>
-        <text>SC</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="23509" y="-18994" z="0"/>
-        <text>Tharbad</text>
-    </marker>
-    <marker type="TEXT" class="PLACE">
-        <pos1 x="17608" y="-12528" z="0"/>
-        <text>beach</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="32749" y="-17268" z="0"/>
-        <text>to Tall Orc</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="37039" y="-20054" z="0"/>
-        <text>Leaflock</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="57256" y="-6621" z="0"/>
-        <text>Ledge</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="49171" y="-15549" z="0"/>
-        <text>Dolion</text>
-    </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="55419" y="-8913" z="0"/>
-        <text>oil in skeleton</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1640" y="-5760" z="0"/>
-        <text>DM</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="31528" y="-17972" z="0"/>
-        <text>Wuda</text>
-    </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="52260" y="-9256" z="0"/>
-        <text>Timed DT!</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="353" y="-6545" z="0"/>
-        <text>TA - Thrain Anvil</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1636" y="-5964" z="0"/>
-        <text>OMT</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="24849" y="-8781" z="0"/>
-        <text>Combe</text>
+        <pos1 x="1147" y="-6154" z="0"/>
+        <text>LP</text>
     </marker>
     <marker type="TEXT" class="OBJECT">
         <pos1 x="32869" y="-23165" z="0"/>
         <text>mithrill key</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
+        <pos1 x="15863" y="-7030" z="0"/>
+        <text>Hobbiton</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1442" y="-5860" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1036" y="-5566" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="11863" y="-20583" z="0"/>
+        <text>DURINS WAY</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
         <pos1 x="24185" y="-9168" z="0"/>
         <text>Staddle</text>
     </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="24324" y="-19456" z="0"/>
+        <text>Ilusionist</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="37410" y="-15268" z="0"/>
+        <pos2 x="37835" y="-15046" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="881" y="-8751" z="0"/>
+        <text>Star pool (spell)</text>
+    </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="-537" y="-8580" z="0"/>
-        <text>Halls of Mandos</text>
+        <pos1 x="11678" y="-9345" z="0"/>
+        <text>Greenholm</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="-58" y="-9349" z="0"/>
+        <pos2 x="27" y="-9244" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40430" y="-4782" z="0"/>
+        <text>6</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="15873" y="-8436" z="0"/>
+        <text>Tuckborough</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="930" y="-5658" z="0"/>
+        <text>BMS</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="17641" y="-7035" z="0"/>
+        <text>Scary</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40186" y="-4646" z="0"/>
+        <text>1</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="44462" y="-6181" z="0"/>
+        <text>Mithnaur the Dragon</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="14442" y="-19552" z="0"/>
+        <text>MORGUL BLADE AREA</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="948" y="-9344" z="0"/>
+        <pos2 x="935" y="-9254" z="0"/>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="37457" y="-6249" z="0"/>
+        <pos2 x="37432" y="-6131" z="0"/>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="44697" y="-7765" z="0"/>
+        <text>New Orc Caves (NOC)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="940" y="-6450" z="0"/>
+        <text>LT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1334" y="-5658" z="0"/>
+        <text>WMT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="13063" y="-14950" z="0"/>
+        <text>MEZAGOR AREA</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="32213" y="-23080" z="0"/>
+        <text>Tower pops dark or white</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="3307" y="-4141" z="0"/>
+        <text>way out to worn trail - seeswnw, to check all rooms - wwww</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1626" y="-6150" z="0"/>
+        <text>WPs</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40538" y="-4782" z="0"/>
+        <text>5</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="51376" y="-3581" z="0"/>
+        <text>ebon wraith</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="10297" y="-4572" z="0"/>
+        <text>Gandalf Intro</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="34614" y="-8390" z="0"/>
+        <text>knock sturdydoor to enter</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="16628" y="-8845" z="0"/>
+        <text>Tanner Maze</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="58982" y="-5688" z="0"/>
+        <text>Black Pool</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="57017" y="-8563" z="0"/>
+        <text>Ghâgul</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="42294" y="-5149" z="0"/>
+        <text>no flee!</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="36572" y="-16375" z="0"/>
+        <text>dwarven skeleton (eq loads inside)</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="9072" y="-15393" z="0"/>
+        <text>Patrol comes until here</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1238" y="-5964" z="0"/>
+        <text>CM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1451" y="-6154" z="0"/>
+        <text>TP</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="37139" y="-20435" z="0"/>
+        <pos2 x="37016" y="-20038" z="0"/>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="28447" y="-20693" z="0"/>
+        <text>put amethyst inset</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="53816" y="-6756" z="0"/>
+        <text>Rahku</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1936" y="-5864" z="0"/>
+        <text>SC</text>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="38454" y="-12782" z="0"/>
+        <text>ABR Dwarven Tombs</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="20249" y="-8544" z="0"/>
+        <text>to lord: sesws</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40332" y="-4784" z="0"/>
+        <text>7</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1232" y="-5658" z="0"/>
+        <text>WMT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1036" y="-5658" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="25905" y="-16064" z="0"/>
+        <pos2 x="25840" y="-16640" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1147" y="-5862" z="0"/>
+        <text>AM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="52303" y="-7320" z="0"/>
+        <text>random exits</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1345" y="-6158" z="0"/>
+        <text>NP</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="32630" y="-20560" z="0"/>
+        <text>Vellum scroll</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="25567" y="-8472" z="0"/>
+        <text>high climb needed</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1647" y="-6352" z="0"/>
+        <text>UL</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1245" y="-6152" z="0"/>
+        <text>LP</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="51653" y="-7744" z="0"/>
+        <text>DT up</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="9159" y="-18591" z="0"/>
+        <text>kinda safe room</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="24633" y="-5781" z="0"/>
+        <text>Sulien</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="19840" y="-10047" z="0"/>
+        <text>Sign</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="22482" y="-7102" z="0"/>
+        <text>to Bill Ferny</text>
+    </marker>
+    <marker type="ARROW" class="ACTION">
+        <pos1 x="36120" y="-15946" z="0"/>
+        <pos2 x="36253" y="-15671" z="0"/>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="12401" y="-17381" z="0"/>
+        <text>MAHAL'S WAY</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="49831" y="-13447" z="0"/>
+        <text>Fell Drake</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4274" y="-3866" z="0"/>
+        <text>from 3 out: wwn</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="41587" y="-12843" z="0"/>
+        <text>Celeborn</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="647" y="-5550" z="0"/>
+        <text>ST</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="847" y="-6056" z="0"/>
+        <text>TF</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="12486" y="-23721" z="0"/>
+        <text>Hshkhlahk</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="17134" y="-7747" z="0"/>
+        <text>Frogmorton</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1634" y="-6252" z="0"/>
+        <text>DWF</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="49" y="-9249" z="0"/>
+        <text>Istari quest</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="31282" y="-17104" z="0"/>
+        <text>corpses from cliff dts go to here!!!</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40551" y="-4634" z="0"/>
+        <text>5</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="24849" y="-8781" z="0"/>
+        <text>Combe</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1742" y="-6064" z="0"/>
+        <text>TP</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="28696" y="-6748" z="0"/>
+        <text>Wight Captain</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="44397" y="-3342" z="0"/>
+        <text>Zaugurz Orc Caves (ZOC)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="35951" y="-16375" z="0"/>
+        <text>2</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1540" y="-6254" z="0"/>
+        <text>VC</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1647" y="-6062" z="0"/>
+        <text>TP</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="-58" y="-9970" z="0"/>
+        <pos2 x="43" y="-9871" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36348" y="-16675" z="0"/>
+        <text>8</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="35004" y="-4452" z="0"/>
+        <text>opening - noflee !!!</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="39574" y="-5024" z="0"/>
+        <text>Strange Black Helmet</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="450" y="-9847" z="0"/>
+        <pos2 x="595" y="-9923" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="25532" y="-6958" z="0"/>
+        <text>up leads to Necromancer treasure room</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="19417" y="-7870" z="0"/>
+        <text>Wandering Path</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="57300" y="-5672" z="0"/>
+        <text>Mirkwood Morass</text>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="23284" y="-7866" z="0"/>
+        <text>OER by Rock</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1036" y="-6447" z="0"/>
+        <text>LT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="20620" y="-13571" z="0"/>
+        <text>Morthan Blacksoul</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1047" y="-6064" z="0"/>
+        <text>ST</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="46658" y="-9164" z="0"/>
+        <text>Guardian - loads noc pbs</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="24155" y="-5377" z="0"/>
+        <text>Mewlip Cave</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="38522" y="-11022" z="0"/>
+        <text>Washmhûrz</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="9350" y="-5450" z="0"/>
+        <text>slithering snakes</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="10572" y="-15345" z="0"/>
+        <text>AZGHAL WAY</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="37525" y="-14432" z="0"/>
+        <text>Huge white bear</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="18785" y="-9207" z="0"/>
+        <text>Old Forest</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="37375" y="-20056" z="0"/>
+        <text>Ent</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="22361" y="-2550" z="0"/>
+        <text>Witch</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="29008" y="-19042" z="0"/>
+        <text>Ost-in-Edhil</text>
+    </marker>
+    <marker type="ARROW" class="ACTION">
+        <pos1 x="38952" y="-19936" z="0"/>
+        <pos2 x="39133" y="-19813" z="0"/>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="34586" y="-5766" z="0"/>
+        <text>hatch - noflee!!!</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="20106" y="-4469" z="0"/>
+        <text>Scarred (dagger quest)</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="17359" y="-9545" z="0"/>
+        <text>&quot;hermit&quot;</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="28332" y="-17087" z="0"/>
+        <text>Amanrandil</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="50894" y="-2776" z="0"/>
+        <pos2 x="51179" y="-2795" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="949" y="-5962" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="37497" y="-18362" z="0"/>
+        <text>Jeraton</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="9388" y="-15441" z="0"/>
+        <text>AZGHAL WAY</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="37835" y="-19340" z="0"/>
+        <text>one person only on bridge!</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="13888" y="-21656" z="0"/>
+        <text>UMUK AREA</text>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="17608" y="-12528" z="0"/>
+        <text>beach</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="48310" y="-10355" z="0"/>
+        <text>Azra-Zaira</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="631" y="-9937" z="0"/>
+        <text>Create focus</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1036" y="-5764" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="32747" y="-17750" z="0"/>
+        <text>to Wyrdda</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="33032" y="-25558" z="0"/>
+        <text>Eyot in the Isen</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="50812" y="-14838" z="0"/>
+        <text>search exit</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="49171" y="-15549" z="0"/>
+        <text>Dolion</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="13567" y="-17485" z="0"/>
+        <text>MAHAL'S WAY</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="14789" y="-8857" z="0"/>
+        <text>chocolates</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="12385" y="-24648" z="0"/>
+        <text>worms up, lure them d</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="8040" y="-4998" z="0"/>
+        <text>pull lever</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="42360" y="-17460" z="0"/>
+        <pos2 x="42170" y="-17663" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36442" y="-22213" z="0"/>
+        <text>FALL!!!</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="34624" y="-11324" z="0"/>
+        <text>place to 'corrupt' items</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="8573" y="-6849" z="0"/>
+        <text>ratty moneybag</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4030" y="-3991" z="0"/>
+        <text>2</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="28943" y="-18359" z="0"/>
+        <text>bandit leader</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="54457" y="-8254" z="0"/>
+        <text>exits change over time</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="32632" y="-20693" z="0"/>
+        <text>put star hole</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="55419" y="-8913" z="0"/>
+        <text>oil in skeleton</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="42265" y="-4165" z="0"/>
+        <text>HSB</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="10575" y="-23754" z="0"/>
+        <text>Muranog area</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="547" y="-5554" z="0"/>
+        <text>TS</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36738" y="-16967" z="0"/>
+        <text>6</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="1977" y="-5358" z="0"/>
+        <text>18 STR required to open.</text>
+    </marker>
+    <marker type="ARROW" class="COMMENT">
+        <pos1 x="3335" y="-4166" z="0"/>
+        <pos2 x="3484" y="-4548" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="44926" y="-13375" z="0"/>
+        <text>Offa</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="21641" y="-12261" z="0"/>
+        <text>BIG John</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="8380" y="-20568" z="0"/>
+        <text>WEST GATE MORIA</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="55247" y="-9062" z="0"/>
+        <text>Webs! Fall damage.</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="21720" y="-1252" z="0"/>
+        <text>Fornost</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="10198" y="-6854" z="0"/>
+        <text>White Tower</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1242" y="-6256" z="0"/>
+        <text>MP</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="57256" y="-6621" z="0"/>
+        <text>Ledge</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="34533" y="-11220" z="0"/>
+        <text>Black Altar</text>
+    </marker>
+    <marker type="ARROW" class="LOCALITY">
+        <pos1 x="13153" y="-8654" z="0"/>
+        <pos2 x="12924" y="-8534" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="33161" y="-16662" z="0"/>
+        <text>to Tall Orc</text>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="27417" y="-17058" z="0"/>
+        <text>Great Causeway</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4272" y="-3935" z="0"/>
+        <text>from 4 out: swn</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="438" y="-5939" z="0"/>
+        <text>BMS - entrance</text>
+    </marker>
+    <marker type="ARROW" class="PLACE">
+        <pos1 x="23339" y="-7750" z="0"/>
+        <pos2 x="23270" y="-7867" z="0"/>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="50242" y="-6772" z="0"/>
+        <text>Small Village</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="45949" y="-4557" z="0"/>
+        <pos2 x="46051" y="-4395" z="0"/>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="12380" y="-20662" z="0"/>
+        <text>MUSTERING STAIRS</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1449" y="-6250" z="0"/>
+        <text>VC</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="6064" y="-3752" z="0"/>
+        <pos2 x="6045" y="-3665" z="0"/>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="50021" y="-18259" z="0"/>
+        <text>out via backway</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="347" y="-6245" z="0"/>
+        <text>Lair - Lair of the Spiders</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="31052" y="-24855" z="0"/>
+        <text>Wulfston</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="34624" y="-16879" z="0"/>
+        <pos2 x="35072" y="-17048" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4030" y="-3735" z="0"/>
+        <text>4</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="40857" y="-6084" z="0"/>
+        <text>Pineforest</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1447" y="-5962" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="-78" y="-10025" z="0"/>
+        <text>Sun pool (+5 ob)</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="35910" y="-16058" z="0"/>
+        <pos2 x="35961" y="-16065" z="0"/>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="2758" y="-8184" z="0"/>
+        <text>Ferry</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40532" y="-4651" z="0"/>
+        <text>GC IN: NS EE NE SN EW</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="851" y="-6347" z="0"/>
+        <text>BP</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="38169" y="-10560" z="0"/>
+        <text>Mrak</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1440" y="-6556" z="0"/>
+        <text>CT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1736" y="-6152" z="0"/>
+        <text>WF</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38232" y="-7486" z="0"/>
+        <text>7</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="41624" y="-14875" z="0"/>
+        <text>Fletcher</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="51015" y="-16250" z="0"/>
+        <text>out via mining</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="3870" y="-3639" z="0"/>
+        <text>Maze</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="61126" y="-6160" z="0"/>
+        <text>Urumûrk</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="9721" y="-23788" z="0"/>
+        <text>worms</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="945" y="-6354" z="0"/>
+        <text>SR</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="30129" y="-6582" z="0"/>
+        <text>web here, burn it with natural firesource</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="50707" y="-12358" z="0"/>
+        <text>Morgundul Encampment</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="19622" y="-10139" z="0"/>
+        <text>hunting place</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="20451" y="-15281" z="0"/>
+        <text>pick to dig in SK</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="33629" y="-19481" z="0"/>
+        <text>lift</text>
+    </marker>
+    <marker type="ARROW" class="COMMENT">
+        <pos1 x="9160" y="-15397" z="0"/>
+        <pos2 x="9165" y="-15552" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1545" y="-5760" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40232" y="-5040" z="0"/>
+        <text>1</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="58436" y="-8646" z="0"/>
+        <text>Scarred Fell Beast</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="26336" y="-18918" z="0"/>
+        <text>Master Assassin</text>
+    </marker>
+    <marker type="ARROW" class="LOCALITY">
+        <pos1 x="17180" y="-8095" z="0"/>
+        <pos2 x="17490" y="-8355" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="42724" y="-4632" z="0"/>
+        <text>loads branch</text>
+    </marker>
+    <marker type="TEXT" class="HERB">
+        <pos1 x="9606" y="-6955" z="0"/>
+        <text>anemone</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="33250" y="-19739" z="0"/>
+        <text>top level</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="26626" y="-6791" z="0"/>
+        <text>CHOSE A PATH - w s e</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="11705" y="-18886" z="0"/>
+        <text>Shaghosh</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="43068" y="-4755" z="0"/>
+        <pos2 x="42776" y="-4629" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="842" y="-5658" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="46953" y="-5100" z="0"/>
+        <text>loads branch</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="17163" y="-8060" z="0"/>
+        <text>Woodhall</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="51196" y="-2794" z="0"/>
+        <text>Eblees</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="30078" y="-17181" z="0"/>
+        <text>Cinard the thief</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36343" y="-16372" z="0"/>
+        <text>1</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="50910" y="-3569" z="0"/>
+        <text>fall !!!</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4274" y="-3995" z="0"/>
+        <text>from 5 out: wn</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1445" y="-6447" z="0"/>
+        <text>MT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="57059" y="-6357" z="0"/>
+        <text>Durbûk-urdan</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="38819" y="-11840" z="0"/>
+        <text>Gukk</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="25004" y="-5976" z="0"/>
+        <text>Angrim</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="21184" y="-7665" z="0"/>
+        <text>Staddle</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1047" y="-5460" z="0"/>
+        <text>CO</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="49015" y="-17033" z="0"/>
+        <text>Hidden island</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1453" y="-6062" z="0"/>
+        <text>NP</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="27552" y="-8275" z="0"/>
+        <pos2 x="27830" y="-8059" z="0"/>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="51904" y="-5485" z="0"/>
+        <text>Ingrove</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="936" y="-5566" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="46335" y="-16075" z="0"/>
+        <text>Lazrria</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1540" y="-6356" z="0"/>
+        <text>MC</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="17127" y="-10990" z="0"/>
+        <text>Wight Lord zone</text>
     </marker>
     <marker type="TEXT" class="ACTION">
         <pos1 x="32451" y="-6361" z="0"/>
         <text>'pull crank'</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1334" y="-5968" z="0"/>
-        <text>CMT</text>
+        <pos1 x="1645" y="-5566" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40676" y="-4857" z="0"/>
+        <text>out: spam e,w</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="2070" y="-6760" z="0"/>
+        <text>BC</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="18990" y="-8958" z="0"/>
+        <text>to wandering path</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="39188" y="-20548" z="0"/>
+        <text>Beechbone</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="44222" y="-7678" z="0"/>
+        <text>out via crack</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="41689" y="-17951" z="0"/>
+        <text>Taurion - makes elven bows from orkish, just give it to him</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="48311" y="-11180" z="0"/>
+        <text>Niuldor the Herbalist</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="24264" y="-8560" z="0"/>
+        <text>Archet</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="20660" y="-8445" z="0"/>
+        <text>fissures -&gt; hatch: 2s, e, n, w, s, e,  n, 3e</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="48294" y="-11874" z="0"/>
+        <text>Grotbrúg</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="16229" y="-7653" z="0"/>
+        <text>Harle</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="35103" y="-17043" z="0"/>
+        <text>going w or d without good climb leads to fall to bears and -100hp</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="20249" y="-8591" z="0"/>
+        <text>to Bree: nnn</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40684" y="-4453" z="0"/>
+        <text>out: spam s,w</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40553" y="-3859" z="0"/>
+        <text>Blood Wight key</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="22330" y="-2737" z="0"/>
+        <text>(seeing lore)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="20460" y="-3866" z="0"/>
+        <text>shadow lore</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="6875" y="-9917" z="0"/>
+        <text>Find safe passage over bridges</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="37333" y="-20238" z="0"/>
+        <pos2 x="37357" y="-20047" z="0"/>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="36574" y="-21830" z="0"/>
+        <pos2 x="36417" y="-22213" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1349" y="-5566" z="0"/>
+        <text>DT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="31528" y="-17972" z="0"/>
+        <text>Wuda</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="58512" y="-5476" z="0"/>
+        <text>Misty Swamp</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="245" y="-6450" z="0"/>
+        <text>SR - a Suply Room within the Mine</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="39065" y="-19950" z="0"/>
+        <text>spider area</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="33666" y="-20243" z="0"/>
+        <text>Liche</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="18975" y="-11658" z="0"/>
+        <text>sign -&gt; hatch: e s w e</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1542" y="-5658" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="18041" y="-8843" z="0"/>
+        <pos2 x="18261" y="-8657" z="0"/>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="32387" y="-22691" z="0"/>
+        <text>BHSB</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="10210" y="-8077" z="0"/>
+        <text>Aldereon</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="845" y="-6247" z="0"/>
+        <text>BP</text>
     </marker>
     <marker type="TEXT" class="ACTION">
-        <pos1 x="3204" y="-6715" z="0"/>
-        <text>pull handle</text>
+        <pos1 x="41786" y="-14241" z="0"/>
+        <text>knock greatgates</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="55159" y="-7659" z="0"/>
+        <text>random exits</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="45908" y="-11885" z="0"/>
+        <text>Luxzúm</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4130" y="-3891" z="0"/>
+        <text>3</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="25470" y="-8568" z="0"/>
+        <pos2 x="25565" y="-8657" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="37521" y="-13719" z="0"/>
+        <text>Sage</text>
+    </marker>
+    <marker type="LINE" class="GENERIC">
+        <pos1 x="20352" y="-8045" z="0"/>
+        <pos2 x="20757" y="-8409" z="0"/>
+    </marker>
+    <marker type="TEXT" class="ROAD">
+        <pos1 x="20905" y="-7764" z="0"/>
+        <text>OERMG</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="932" y="-6254" z="0"/>
+        <text>DkP</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="55814" y="-8685" z="0"/>
+        <text>oil in crate</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1842" y="-5856" z="0"/>
+        <text>NH</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1236" y="-5566" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="33693" y="-8361" z="0"/>
+        <text>Bill, Bert, Tom</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40186" y="-4553" z="0"/>
+        <text>2</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="54818" y="-7470" z="0"/>
+        <text>Spiders, random exits</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="38295" y="-20976" z="0"/>
+        <text>lever jar</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="51657" y="-6762" z="0"/>
+        <text>chunk of metal</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="34494" y="-6136" z="0"/>
+        <text>call open</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="17837" y="-11358" z="0"/>
+        <text>to waterfall</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="17121" y="-7657" z="0"/>
+        <text>Harle</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="5549" y="-5158" z="0"/>
+        <text>throw rope stump</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="25453" y="-8539" z="0"/>
+        <text>randoms</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1434" y="-5658" z="0"/>
+        <text>WMT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1402" y="-8662" z="0"/>
+        <text>Ferry</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="2370" y="-7426" z="0"/>
+        <text>Forlond</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="351" y="-6347" z="0"/>
+        <text>SC - Storage Chamber</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="32218" y="-20339" z="0"/>
+        <text>loads branch</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="46723" y="-6953" z="0"/>
+        <text>Nagash</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="18063" y="-8852" z="0"/>
+        <text>Standelf</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="47838" y="-4565" z="0"/>
+        <text>Vale Tower</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="706" y="-6828" z="0"/>
+        <text>Spiders Lair (3 x great dark spider, one loads key)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="947" y="-5862" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="9436" y="-5046" z="0"/>
+        <text>Black Hill</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1545" y="-6556" z="0"/>
+        <text>Lair</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="57561" y="-6183" z="0"/>
+        <text>Shabarakh</text>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="637" y="-8594" z="0"/>
+        <text>Valinor</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="21542" y="-2761" z="0"/>
+        <text>Fornost</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="32109" y="-22619" z="0"/>
+        <text>pull lever from inside</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1240" y="-6450" z="0"/>
+        <text>MT</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="39154" y="-19801" z="0"/>
+        <text>dont kill just remove poison roots</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="57634" y="-5833" z="0"/>
+        <text>Spiders block exit</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1340" y="-6352" z="0"/>
+        <text>BP</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="26603" y="-5662" z="0"/>
+        <text>ENTER DK AREA</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="38034" y="-20262" z="0"/>
+        <text>branch</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="58179" y="-8342" z="0"/>
+        <text>hack bushes</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="30685" y="-17737" z="0"/>
+        <pos2 x="31259" y="-17111" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1047" y="-6356" z="0"/>
+        <text>DP</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="21086" y="-12076" z="0"/>
+        <text>FGC spirit</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="38860" y="-9208" z="0"/>
+        <text>Brolg</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="19847" y="-14285" z="0"/>
+        <text>to enter say 'open durin'</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="34416" y="-20287" z="-2"/>
+        <text>Unqalóme</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="39047" y="-20446" z="0"/>
+        <pos2 x="39162" y="-20530" z="0"/>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="27554" y="-8279" z="0"/>
+        <pos2 x="27235" y="-8159" z="0"/>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="25472" y="-8570" z="0"/>
+        <pos2 x="25659" y="-8657" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="43797" y="-3828" z="0"/>
+        <text>Ice Demon</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="938" y="-5760" z="0"/>
+        <text>MT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="34860" y="-3062" z="0"/>
+        <text>Squaretooth</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="36843" y="-20953" z="0"/>
+        <pos2 x="37228" y="-21312" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="34771" y="-11183" z="0"/>
+        <text>Poxúk</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="9128" y="-16120" z="0"/>
+        <text>ICEWALL (portable, eagle)</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="33839" y="-13268" z="0"/>
+        <text>Bruzhor</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="42634" y="-4253" z="0"/>
+        <text>Blood Wight</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="35953" y="-16971" z="0"/>
+        <text>4</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="23934" y="-5660" z="0"/>
+        <text>Gilded ghost</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36345" y="-16971" z="0"/>
+        <text>5</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="342" y="-6147" z="0"/>
+        <text>EDL - Entrance of Dark Lair</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="19301" y="-8450" z="0"/>
+        <text>Stock</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="26578" y="-6264" z="0"/>
+        <text>AFTER ENTERING MIROR</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="19661" y="-9452" z="0"/>
+        <text>Tom's house</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="28878" y="-18758" z="0"/>
+        <text>steel shafted lance</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1645" y="-5662" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="31839" y="-16647" z="0"/>
+        <text>Dwarven Overseer</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="41018" y="-17468" z="0"/>
+        <text>flask, rope, wafer</text>
+    </marker>
+    <marker type="ARROW" class="MOB">
+        <pos1 x="46540" y="-6943" z="0"/>
+        <pos2 x="46400" y="-6868" z="0"/>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="17457" y="-8841" z="0"/>
+        <text>Rushey</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="53469" y="-8237" z="0"/>
+        <text>Tangle</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="34480" y="-16573" z="0"/>
+        <text>loads branch</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="36799" y="-16250" z="0"/>
+        <text>Crazed dwarf</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="52260" y="-9256" z="0"/>
+        <text>Timed DT!</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="35982" y="-16066" z="0"/>
+        <text>Kraken (and tentacles)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1636" y="-5964" z="0"/>
+        <text>OMT</text>
+    </marker>
+    <marker type="ARROW" class="ACTION">
+        <pos1 x="34273" y="-8305" z="0"/>
+        <pos2 x="34600" y="-8373" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="7454" y="-4476" z="0"/>
+        <text>loads rope</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40451" y="-4382" z="0"/>
+        <text>8</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="38915" y="-4876" z="0"/>
+        <text>Hillmen Village</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="58118" y="-5661" z="0"/>
+        <text>Kral the Zaugurz scout</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1734" y="-6254" z="0"/>
+        <text>DTF</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="47847" y="-15074" z="0"/>
+        <text>Throulhuk</text>
+    </marker>
+    <marker type="ARROW" class="ACTION">
+        <pos1 x="3250" y="-6680" z="0"/>
+        <pos2 x="3354" y="-6464" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="13724" y="-16052" z="0"/>
+        <text>SPECTYRE</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="23509" y="-18994" z="0"/>
+        <text>Tharbad</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="12584" y="-20077" z="0"/>
+        <text>ACCESSWAY</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="37499" y="-18043" z="0"/>
+        <text>Berel</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1449" y="-6356" z="0"/>
+        <text>MC</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="38365" y="-8355" z="0"/>
+        <text>Ohurk Chief</text>
+    </marker>
+    <marker type="ARROW" class="PLACE">
+        <pos1 x="12670" y="-8325" z="0"/>
+        <pos2 x="12482" y="-8155" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1545" y="-6058" z="0"/>
+        <text>TP</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="837" y="-8956" z="0"/>
+        <pos2 x="856" y="-8742" z="0"/>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="46837" y="-5230" z="0"/>
+        <pos2 x="46926" y="-5101" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="12672" y="-21187" z="0"/>
+        <text>PANEL</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="48435" y="-8339" z="0"/>
+        <pos2 x="48456" y="-8756" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38436" y="-7788" z="0"/>
+        <text>1</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="31850" y="-20563" z="0"/>
+        <pos2 x="32195" y="-20342" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38547" y="-7694" z="0"/>
+        <text>3</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1236" y="-6354" z="0"/>
+        <text>MP</text>
     </marker>
     <marker type="TEXT" class="HERB">
         <pos1 x="8750" y="-8150" z="0"/>
         <text>ragwort</text>
     </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="41618" y="-5673" z="0"/>
+        <text>Angurboda</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="14220" y="-7952" z="0"/>
+        <text>Great Smials</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="36134" y="-6082" z="0"/>
+        <text>dark broadsword and shield</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="46429" y="-6861" z="0"/>
+        <text>Sad Farmer's kids</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="50516" y="-5854" z="0"/>
+        <text>Honburg</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="849" y="-6156" z="0"/>
+        <text>DF</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="46171" y="-17174" z="0"/>
+        <text>Rikurr</text>
+    </marker>
     <marker type="TEXT" class="COMMENT">
-        <pos1 x="14582" y="-7684" z="0"/>
-        <text>Infusion</text>
+        <pos1 x="9380" y="-18981" z="0"/>
+        <text>BOULDERS - 150hps</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="8450" y="-4250" z="0"/>
+        <text>rat infestation</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="13740" y="-17083" z="0"/>
+        <text>SPECTYRE</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="34610" y="-5307" z="0"/>
+        <text>Warrens</text>
+    </marker>
+    <marker type="LINE" class="GENERIC">
+        <pos1 x="19333" y="-11359" z="0"/>
+        <pos2 x="19085" y="-11621" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="56242" y="-8719" z="0"/>
+        <text>Bald Orc</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1140" y="-6358" z="0"/>
+        <text>DP</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="19643" y="-10110" z="0"/>
+        <pos2 x="19763" y="-9952" z="0"/>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40263" y="-4382" z="0"/>
+        <text>6</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="26936" y="-6077" z="0"/>
+        <text>MAZE - libram</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="847" y="-5862" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="353" y="-6545" z="0"/>
+        <text>TA - Thrain Anvil</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="45476" y="-11177" z="0"/>
+        <text>Log Jam (Only holds one person at a time.)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4274" y="-3800" z="0"/>
+        <text>from 2 out: nwn</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="18646" y="-5659" z="0"/>
+        <text>Dwaling</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="12458" y="-22615" z="0"/>
+        <text>Balrog</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="7902" y="-5491" z="0"/>
+        <text>Hermit</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38438" y="-7569" z="0"/>
+        <text>8</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="33529" y="-20074" z="0"/>
+        <text>bottom level</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1145" y="-6445" z="0"/>
+        <text>WtT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1230" y="-5862" z="0"/>
+        <text>WMT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="37626" y="-7969" z="0"/>
+        <text>FORD</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="17582" y="-11715" z="0"/>
+        <text>DD SEES DD ESS</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="4920" y="-3883" z="0"/>
+        <text>Amon Othar</text>
+    </marker>
+    <marker type="ARROW" class="ACTION">
+        <pos1 x="34489" y="-6428" z="0"/>
+        <pos2 x="34463" y="-6145" z="0"/>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="47218" y="-16464" z="0"/>
+        <text>small elven bag</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="9678" y="-6746" z="0"/>
+        <text>one-eyed wolf</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="5422" y="-6582" z="0"/>
+        <text>Elostirion</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="46078" y="-4398" z="0"/>
+        <text>load branch</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="56839" y="-7457" z="0"/>
+        <text>Werewolves</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="60156" y="-7471" z="0"/>
+        <text>Mine</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1140" y="-6062" z="0"/>
+        <text>ST</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="46544" y="-4913" z="0"/>
+        <text>Noc entrance via slab</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1538" y="-6445" z="0"/>
+        <text>MC</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="23021" y="-20042" z="0"/>
+        <text>Chief of Tharbad</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="41834" y="-3880" z="0"/>
+        <text>Half-Elven Cut-Throat (picks upgrade)</text>
     </marker>
     <marker type="TEXT" class="MOB">
         <pos1 x="25967" y="-8756" z="0"/>
         <text>Necromancer</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="44222" y="-16125" z="0"/>
-        <text>rent place up</text>
+        <pos1 x="27587" y="-8279" z="0"/>
+        <text>Dark Clump in the trees</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1740" y="-5662" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="4274" y="-3737" z="0"/>
+        <text>from 1 out: n</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="645" y="-5458" z="0"/>
+        <text>ST</text>
     </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="34728" y="-17732" z="0"/>
-        <text>Rushak</text>
+        <pos1 x="52525" y="-14057" z="0"/>
+        <text>sad troll mother</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="39292" y="-14567" z="0"/>
+        <text>ferocious reptile maze</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="46183" y="-8654" z="0"/>
+        <text>out via slag</text>
+    </marker>
+    <marker type="ARROW" class="LOCALITY">
+        <pos1 x="18957" y="-8127" z="0"/>
+        <pos2 x="18853" y="-7957" z="0"/>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="3204" y="-6715" z="0"/>
+        <text>pull handle</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38474" y="-7403" z="0"/>
+        <text>4</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1153" y="-5760" z="0"/>
+        <text>WT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1455" y="-5758" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="LINE" class="COMMENT">
+        <pos1 x="30361" y="-6955" z="0"/>
+        <pos2 x="30365" y="-6627" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="9105" y="-17668" z="0"/>
+        <text>packrat key - circlet/crown</text>
+    </marker>
+    <marker type="TEXT" class="HERB">
+        <pos1 x="8286" y="-7901" z="0"/>
+        <text>hawkweed</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="50661" y="-6400" z="0"/>
+        <text>Home of Beorn</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="947" y="-6160" z="0"/>
+        <text>CP</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="851" y="-6445" z="0"/>
+        <text>DC</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="33294" y="-19454" z="0"/>
+        <text>middle level</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="21387" y="-7565" z="0"/>
+        <text>Combe</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="35362" y="-13178" z="0"/>
+        <text>loads branch</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1242" y="-5764" z="0"/>
+        <text>WT</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="21106" y="-7762" z="0"/>
+        <text>Bree</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="20249" y="-8491" z="0"/>
+        <text>In the bushes:</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1845" y="-5947" z="0"/>
+        <text>CC</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1040" y="-6250" z="0"/>
+        <text>DkP</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1545" y="-5858" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="942" y="-6060" z="0"/>
+        <text>CI</text>
+    </marker>
+    <marker type="LINE" class="MOB">
+        <pos1 x="1496" y="-6598" z="0"/>
+        <pos2 x="961" y="-6766" z="0"/>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="9521" y="-15650" z="0"/>
+        <text>Way to CIRCLET place</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="36442" y="-7659" z="0"/>
+        <text>SSC</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38349" y="-7401" z="0"/>
+        <text>5</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="41040" y="-4551" z="0"/>
+        <text>Dark Tower</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="56360" y="-6885" z="0"/>
+        <text>Frychra</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="3069" y="-8333" z="0"/>
+        <text>Harlond</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="37345" y="-15319" z="0"/>
+        <text>move drain!!!</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="39938" y="-4174" z="0"/>
+        <text>Ghostly Captain</text>
+    </marker>
+    <marker type="TEXT" class="ACTION">
+        <pos1 x="36270" y="-15671" z="0"/>
+        <text>West Moria gates (say 'friend' to enter)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40365" y="-4382" z="0"/>
+        <text>7</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
         <pos1 x="958" y="-9242" z="0"/>
@@ -589442,273 +589295,485 @@ those who dare to walk under them.
         <pos1 x="10770" y="-9552" z="0"/>
         <text>Nagrorh</text>
     </marker>
-    <marker type="ARROW" class="MOB">
-        <pos1 x="36843" y="-20953" z="0"/>
-        <pos2 x="37228" y="-21312" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="58512" y="-5476" z="0"/>
-        <text>Misty Swamp</text>
-    </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="8040" y="-4998" z="0"/>
-        <text>pull lever</text>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1334" y="-5968" z="0"/>
+        <text>CMT</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="20249" y="-8544" z="0"/>
-        <text>to lord: sesws</text>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="18041" y="-8843" z="0"/>
-        <pos2 x="18261" y="-8657" z="0"/>
-    </marker>
-    <marker type="ARROW" class="COMMENT">
-        <pos1 x="3335" y="-4166" z="0"/>
-        <pos2 x="3484" y="-4548" z="0"/>
-    </marker>
-    <marker type="ARROW" class="COMMENT">
-        <pos1 x="9160" y="-15397" z="0"/>
-        <pos2 x="9165" y="-15552" z="0"/>
+        <pos1 x="1332" y="-5862" z="0"/>
+        <text>WMT</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="13567" y="-17485" z="0"/>
-        <text>MAHAL'S WAY</text>
+        <pos1 x="25730" y="-8372" z="0"/>
+        <text>Necromancer zone</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="2346" y="-4038" z="0"/>
+        <text>Blue Mountains</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1236" y="-5566" z="0"/>
-        <text>ODT</text>
+        <pos1 x="17433" y="-12839" z="0"/>
+        <text>pillar room</text>
     </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="5527" y="-5081" z="0"/>
-        <text>tie rope tree</text>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="59431" y="-5815" z="0"/>
+        <text>Altar</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="7721" y="-5794" z="0"/>
+        <text>Way Station</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1640" y="-5862" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40530" y="-4726" z="0"/>
+        <text>GC OUT: WS EW</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="14582" y="-7684" z="0"/>
+        <text>Infusion</text>
     </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="23021" y="-20042" z="0"/>
-        <text>Chief of Tharbad</text>
+        <pos1 x="49288" y="-11877" z="0"/>
+        <text>Rostam</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="32251" y="-6260" z="0"/>
+        <text>Scaly Beast - like 20 muddled rooms!</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="42180" y="-17697" z="0"/>
-        <text>kill all and drag corpses to center room, then go up</text>
+        <pos1 x="40455" y="-4634" z="0"/>
+        <text>4</text>
+    </marker>
+    <marker type="LINE" class="LOCALITY">
+        <pos1 x="18333" y="-11366" z="0"/>
+        <pos2 x="19085" y="-11616" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="35309" y="-10835" z="0"/>
+        <text>Osbert</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="52258" y="-12981" z="0"/>
+        <text>out via branches</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1538" y="-6445" z="0"/>
-        <text>MC</text>
+        <pos1 x="1736" y="-6656" z="0"/>
+        <text>BL</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="1036" y="-6447" z="0"/>
-        <text>LT</text>
+        <pos1 x="1345" y="-6450" z="0"/>
+        <text>MT</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="35253" y="-21173" z="0"/>
+        <text>Treebeard</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1740" y="-5758" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="30734" y="-19143" z="0"/>
+        <text>Wuda</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="35946" y="-16675" z="0"/>
+        <text>3</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="25947" y="-16062" z="0"/>
+        <text>timed DT !!!</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1742" y="-5564" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="18905" y="-8160" z="0"/>
+        <text>Newbury</text>
+    </marker>
+    <marker type="TEXT" class="OBJECT">
+        <pos1 x="7967" y="-5967" z="0"/>
+        <text>marred wedding ring</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="838" y="-5566" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1640" y="-5760" z="0"/>
+        <text>DM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1136" y="-5566" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="44997" y="-11368" z="0"/>
+        <text>The log jam is not permanent, it will vanish at times. Perhaps seasonal?</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1449" y="-5566" z="0"/>
+        <text>DT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="53129" y="-7946" z="0"/>
+        <text>Trees</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="44077" y="-17745" z="0"/>
+        <text>to enter elven homes: call, climb ladder (elf), or climb up (good climb needed)</text>
     </marker>
     <marker type="TEXT" class="MOB">
         <pos1 x="37256" y="-21322" z="0"/>
         <text>&quot;sad tree&quot;</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="2286" y="-8971" z="0"/>
-        <text>Grey Ship</text>
+        <pos1 x="21187" y="-7461" z="0"/>
+        <text>Archet</text>
     </marker>
-    <marker type="TEXT" class="ROAD">
-        <pos1 x="20905" y="-7764" z="0"/>
-        <text>OERMG</text>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="34718" y="-22888" z="0"/>
+        <text>Throkrath</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="23158" y="-9047" z="0"/>
-        <text>Bree</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="58436" y="-8646" z="0"/>
-        <text>Scarred Fell Beast</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40553" y="-4382" z="0"/>
-        <text>9</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="41834" y="-3880" z="0"/>
-        <text>Half-Elven Cut-Throat (picks upgrade)</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="25532" y="-6958" z="0"/>
-        <text>up leads to Necromancer treasure room</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="33621" y="-22153" z="0"/>
-        <text>Yerik the Sage</text>
+        <pos1 x="10442" y="-16593" z="0"/>
+        <text>BULAG AREA</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="10572" y="-15345" z="0"/>
-        <text>AZGHAL WAY</text>
+        <pos1 x="19847" y="-1143" z="0"/>
+        <text>Old Fornost Castle</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="9742" y="-16052" z="0"/>
+        <text>Bulag Area</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="12955" y="-8531" z="0"/>
+        <text>Michel Delving</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="18975" y="-11695" z="0"/>
+        <text>hatch -&gt; sign: w n e s</text>
     </marker>
     <marker type="TEXT" class="PLACE">
-        <pos1 x="38454" y="-12782" z="0"/>
-        <text>ABR Dwarven Tombs</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="19661" y="-9452" z="0"/>
-        <text>Tom's house</text>
+        <pos1 x="50155" y="-5544" z="0"/>
+        <text>Old Hobbit Mill</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
         <pos1 x="1047" y="-6152" z="0"/>
         <text>NC</text>
     </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1047" y="-5460" z="0"/>
-        <text>CO</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="12584" y="-20077" z="0"/>
-        <text>ACCESSWAY</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="21106" y="-7762" z="0"/>
-        <text>Bree</text>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="47838" y="-4565" z="0"/>
-        <text>Vale Tower</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="40430" y="-4782" z="0"/>
-        <text>6</text>
-    </marker>
-    <marker type="ARROW" class="LOCALITY">
-        <pos1 x="13153" y="-8654" z="0"/>
-        <pos2 x="12924" y="-8534" z="0"/>
-    </marker>
-    <marker type="ARROW" class="GENERIC">
-        <pos1 x="27552" y="-8275" z="0"/>
-        <pos2 x="27830" y="-8059" z="0"/>
-    </marker>
-    <marker type="TEXT" class="LOCALITY">
-        <pos1 x="19182" y="-11561" z="0"/>
-        <text>Lord entrance</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38542" y="-7801" z="0"/>
-        <text>2</text>
-    </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="56242" y="-8719" z="0"/>
-        <text>Bald Orc</text>
+        <pos1 x="50243" y="-13766" z="0"/>
+        <text>Druidess</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="37022" y="-4175" z="0"/>
+        <text>daylight here</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="647" y="-5650" z="0"/>
-        <text>MS</text>
+        <pos1 x="1138" y="-6256" z="0"/>
+        <text>LP</text>
     </marker>
     <marker type="TEXT" class="ACTION">
         <pos1 x="38267" y="-21077" z="0"/>
         <text>&quot;reveal bowl&quot;</text>
     </marker>
-    <marker type="TEXT" class="ACTION">
-        <pos1 x="28447" y="-20693" z="0"/>
-        <text>put amethyst inset</text>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="47621" y="-12459" z="0"/>
+        <text>loads branch</text>
     </marker>
-    <marker type="TEXT" class="HERB">
-        <pos1 x="8286" y="-7901" z="0"/>
-        <text>hawkweed</text>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="51323" y="-4297" z="0"/>
+        <text>Ushurg</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="45476" y="-11177" z="0"/>
-        <text>Log Jam (Only holds one person at a time.)</text>
+        <pos1 x="1342" y="-6062" z="0"/>
+        <text>NP</text>
     </marker>
-    <marker type="TEXT" class="COMMENT">
-        <pos1 x="51015" y="-16250" z="0"/>
-        <text>out via mining</text>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="34728" y="-17732" z="0"/>
+        <text>Rushak</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="47256" y="-14253" z="0"/>
+        <text>Cloud of Black, Icy Shards</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="30504" y="-6826" z="0"/>
+        <text>Mormaeg</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="17778" y="-9469" z="0"/>
+        <text>Maggot's farm</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="10241" y="-16046" z="0"/>
+        <text>GREY SPIDER</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="3338" y="-5152" z="0"/>
+        <text>Carpenter</text>
+    </marker>
+    <marker type="TEXT" class="PLACE">
+        <pos1 x="12532" y="-8152" z="0"/>
+        <text>Hermit stones</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="11003" y="-20587" z="0"/>
+        <text>CARVEN CROSSROAD</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="37410" y="-15266" z="0"/>
+        <pos2 x="37272" y="-15063" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="61199" y="-5352" z="0"/>
+        <text>Orgolk</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="19859" y="-14233" z="0"/>
+        <text>Spirit Knight</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="23390" y="-17557" z="0"/>
+        <text>Malardil</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38169" y="-21635" z="0"/>
+        <text>not really maze</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="442" y="-5847" z="0"/>
+        <text>BC - Bottom of the Chute</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="22320" y="-3589" z="0"/>
+        <text>Alcove</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1045" y="-5956" z="0"/>
+        <text>AM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40361" y="-4634" z="0"/>
+        <text>3</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1545" y="-5566" z="0"/>
+        <text>DT</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="12001" y="-21564" z="0"/>
+        <text>MUSTERING STAIRS</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="2286" y="-8971" z="0"/>
+        <text>Grey Ship</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="30657" y="-24658" z="0"/>
+        <text>Broghha</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="26478" y="-8664" z="0"/>
+        <text>Barbaras</text>
     </marker>
     <marker type="TEXT" class="OBJECT">
-        <pos1 x="13870" y="-16166" z="0"/>
-        <text>(fine silvery star)</text>
+        <pos1 x="32553" y="-22847" z="0"/>
+        <text>battering ram</text>
     </marker>
     <marker type="TEXT" class="MOB">
-        <pos1 x="30734" y="-19143" z="0"/>
-        <text>Wuda</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="39188" y="-20548" z="0"/>
-        <text>Beechbone</text>
+        <pos1 x="17654" y="-12435" z="0"/>
+        <text>Wight Lord</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="36442" y="-7659" z="0"/>
-        <text>SSC</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="48294" y="-11874" z="0"/>
-        <text>Grotbrúg</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1451" y="-6154" z="0"/>
-        <text>TP</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="9350" y="-5450" z="0"/>
-        <text>slithering snakes</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="38474" y="-7403" z="0"/>
-        <text>4</text>
-    </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="10575" y="-23754" z="0"/>
-        <text>Muranog area</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1453" y="-6062" z="0"/>
-        <text>NP</text>
+        <pos1 x="6059" y="-3664" z="0"/>
+        <text>pull chain</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
         <pos1 x="9847" y="-7847" z="0"/>
         <text>Elven Village</text>
     </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="851" y="-6445" z="0"/>
-        <text>DC</text>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="-537" y="-8580" z="0"/>
+        <text>Halls of Mandos</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="48984" y="-5094" z="0"/>
+        <text>Waulfa</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="52549" y="-15556" z="0"/>
+        <text>Magus</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="13228" y="-17152" z="0"/>
+        <text>commanding orc</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="34533" y="-11220" z="0"/>
-        <text>Black Altar</text>
+        <pos1 x="19182" y="-11561" z="0"/>
+        <text>Lord entrance</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="60831" y="-6972" z="0"/>
+        <text>Broodmother</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="647" y="-5650" z="0"/>
+        <text>MS</text>
+    </marker>
+    <marker type="TEXT" class="COMMENT">
+        <pos1 x="39326" y="-20329" z="0"/>
+        <text>damage fall</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="37039" y="-20054" z="0"/>
+        <text>Leaflock</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="36197" y="-14639" z="0"/>
+        <text>Khuzur</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="9876" y="-16981" z="0"/>
+        <text>worms</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="50332" y="-6051" z="0"/>
+        <text>Honey Village</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="38542" y="-7801" z="0"/>
+        <text>2</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="34445" y="-20048" z="0"/>
+        <text>Unqalóme Area</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="55572" y="-7544" z="0"/>
+        <text>w e w</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="40338" y="-5038" z="0"/>
+        <text>2</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="19563" y="-1850" z="0"/>
+        <text>Kraken (and tentacles)</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1449" y="-6647" z="0"/>
+        <text>EDL</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1134" y="-5658" z="0"/>
+        <text>ODT</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1738" y="-5964" z="0"/>
+        <text>DSP</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="19969" y="-6986" z="0"/>
+        <text>Druid</text>
+    </marker>
+    <marker type="ARROW" class="GENERIC">
+        <pos1 x="37411" y="-15266" z="0"/>
+        <pos2 x="37459" y="-15059" z="0"/>
     </marker>
     <marker type="TEXT" class="ACTION">
-        <pos1 x="5549" y="-5158" z="0"/>
-        <text>throw rope stump</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="35526" y="-6228" z="0"/>
-        <text>slab</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1236" y="-6354" z="0"/>
-        <text>MP</text>
-    </marker>
-    <marker type="TEXT" class="GENERIC">
-        <pos1 x="1545" y="-5760" z="0"/>
-        <text>DM</text>
+        <pos1 x="5527" y="-5081" z="0"/>
+        <text>tie rope tree</text>
     </marker>
     <marker type="TEXT" class="LOCALITY">
-        <pos1 x="53469" y="-8237" z="0"/>
-        <text>Tangle</text>
+        <pos1 x="2045" y="-8769" z="0"/>
+        <text>White Ship</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="847" y="-5954" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1540" y="-5960" z="0"/>
+        <text>OM</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="12601" y="-20388" z="0"/>
+        <text>Karcarak</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="23158" y="-9047" z="0"/>
+        <text>Bree</text>
     </marker>
     <marker type="ARROW" class="GENERIC">
         <pos1 x="42184" y="-5244" z="0"/>
         <pos2 x="42276" y="-5156" z="0"/>
     </marker>
-    <marker type="TEXT" class="MOB">
-        <pos1 x="13063" y="-14950" z="0"/>
-        <text>MEZAGOR AREA</text>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="2934" y="-6284" z="0"/>
+        <text>Mystical ring</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="33294" y="-19454" z="0"/>
-        <text>middle level</text>
+        <pos1 x="34666" y="-22030" z="0"/>
+        <text>damage on opening</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="440" y="-6047" z="0"/>
+        <text>DC - Dark Corner</text>
+    </marker>
+    <marker type="TEXT" class="HERB">
+        <pos1 x="8150" y="-7350" z="0"/>
+        <text>hawkweed</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="13230" y="-20677" z="0"/>
+        <text>DURIN BRIDGE</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="55417" y="-8298" z="0"/>
+        <text>Trees</text>
+    </marker>
+    <marker type="ARROW" class="ACTION">
+        <pos1 x="32044" y="-22739" z="0"/>
+        <pos2 x="32227" y="-22640" z="0"/>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="54500" y="-7335" z="0"/>
+        <text>Vurgl</text>
     </marker>
     <marker type="TEXT" class="COMMENT">
-        <pos1 x="46183" y="-8654" z="0"/>
-        <text>out via slag</text>
+        <pos1 x="12187" y="-23651" z="0"/>
+        <text>Disables all lightsources (for a short time) upon entrance.</text>
+    </marker>
+    <marker type="TEXT" class="LOCALITY">
+        <pos1 x="58423" y="-4866" z="0"/>
+        <text>Dark Cave</text>
+    </marker>
+    <marker type="TEXT" class="MOB">
+        <pos1 x="33743" y="-25249" z="0"/>
+        <text>Rengold the Bard</text>
     </marker>
     <marker type="TEXT" class="GENERIC">
-        <pos1 x="35951" y="-16375" z="0"/>
-        <text>2</text>
+        <pos1 x="1038" y="-5864" z="0"/>
+        <text>OM</text>
     </marker>
-    <marker type="TEXT" class="OBJECT">
-        <pos1 x="38034" y="-20262" z="0"/>
-        <text>branch</text>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="52929" y="-8007" z="0"/>
+        <text>randoms</text>
     </marker>
-    <position x="92" y="-53" z="0"/>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="42180" y="-17697" z="0"/>
+        <text>kill all and drag corpses to center room, then go up</text>
+    </marker>
+    <marker type="TEXT" class="GENERIC">
+        <pos1 x="1349" y="-6550" z="0"/>
+        <text>WP</text>
+    </marker>
+    <position x="380" y="-144" z="0"/>
 </map>
